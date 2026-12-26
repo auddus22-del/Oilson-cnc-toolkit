@@ -19,6 +19,12 @@ Oilson Swiss-Type CNC Toolkit 10-in-1 — official info page + free tap drill ch
 | `sitemap.xml`, `robots.txt` | 검색엔진 등록용 |
 | `.nojekyll` | GitHub Pages Jekyll 처리 생략 |
 
+## 배포 방식
+
+- GitHub Pages: `gh-pages` 브랜치 `/` (루트) → https://auddus22-del.github.io/Oilson-cnc-toolkit/ (https 강제)
+- `main` 브랜치와 내용이 같습니다. 페이지를 고칠 때는 **`main`과 `gh-pages` 두 브랜치에 같은 커밋을 push**하면 GitHub Pages가 자동으로 다시 빌드합니다.
+- 페이지 소스(HTML/CSS/JS)는 `work/oilson-cnc-toolkit-build/build.py`(표·JSON-LD·sitemap 생성)와 `make_og.py`(EN·JA OG 이미지)로 다시 만들 수 있습니다.
+
 ## 무료 공개 레퍼런스
 
 - 넘버탭 기초홀 표 `#0-80` ~ `#12-28` (UNC/UNF) — 절삭탭 표준 드릴 + 전조탭 참고값
