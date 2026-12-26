@@ -30,4 +30,10 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://auddus22-del.github.io/Oilson-cnc-toolkit/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://auddus22-del.github.io/Oilson-cnc-toolkit/"/>
   </url>
+  <url>
+    <loc>https://auddus22-del.github.io/Oilson-cnc-toolkit/privacy.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>

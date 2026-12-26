@@ -13,6 +13,7 @@ Oilson Swiss-Type CNC Toolkit 10-in-1 — official info page + free tap drill ch
 | 경로 | 내용 |
 |---|---|
 | `index.html` / `en/index.html` / `ja/index.html` | 언어별 대표 페이지 (hreflang + 언어 전환) |
+| `privacy.html` | 개인정보처리방침 (국문 본문 + 영문·일문 요약, Google Play 등록용) |
 | `assets/style.css`, `assets/site.js` | 다크/라이트 테마(로컬 저장), 기초홀 표 검색 필터 (추적·외부 요청 없음) |
 | `assets/oilson-toolkit-v1.1.1.png` | 대표 이미지 (OG 이미지·히어로) |
 | `assets/favicon.svg` | 파비콘 |
