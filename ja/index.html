@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="ja" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>オイルソン 複合自動旋盤ツールキット10種 v1.1.1 — タップ下穴径表（インチ #0-80〜#12-28・PT(Rc)・NPT・PF(G)）とG76テーパR早見</title>
+<meta name="description" content="CAD不要。機械の前でそのまま計算・修正！オイルソン「複合自動旋盤ツールキット10種 v1.1.1」公式ページ。無料のタップ下穴径表（インチねじ #0-80〜#12-28、PT(Rc)・NPT・PF(G) 1/16〜1）と、PT・NPT の G76 テーパねじ R = ΔZ ÷ 32 の計算方法。BOOTH（¥1,500）・Gumroad（$9.99）・ラピード（韓国 14,900ウォン）で購入できます。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="오일손 (Oilson)">
+<link rel="canonical" href="https://auddus22-del.github.io/oilson-cnc-toolkit/ja/">
+<link rel="alternate" hreflang="ko" href="https://auddus22-del.github.io/oilson-cnc-toolkit/">
+<link rel="alternate" hreflang="en" href="https://auddus22-del.github.io/oilson-cnc-toolkit/en/">
+<link rel="alternate" hreflang="ja" href="https://auddus22-del.github.io/oilson-cnc-toolkit/ja/">
+<link rel="alternate" hreflang="x-default" href="https://auddus22-del.github.io/oilson-cnc-toolkit/">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('oilson-theme');if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oilson Swiss-Type CNC Toolkit">
+<meta property="og:title" content="オイルソン 複合自動旋盤ツールキット10種 v1.1.1 — 公式ページ">
+<meta property="og:description" content="CAD不要。機械の前でそのまま計算・修正！オイルソン「複合自動旋盤ツールキット10種 v1.1.1」公式ページ。無料のタップ下穴径表（インチねじ #0-80〜#12-28、PT(Rc)・NPT・PF(G) 1/16〜1）と、PT・NPT の G76 テーパねじ R = ΔZ ÷ 32 の計算方法。BOOTH（¥1,500）・Gumroad（$9.99）・ラピード（韓国 14,900ウォン）で購入できます。">
+<meta property="og:url" content="https://auddus22-del.github.io/oilson-cnc-toolkit/ja/">
+<meta property="og:image" content="https://auddus22-del.github.io/oilson-cnc-toolkit/assets/og-ja.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="オイルソン 複合自動旋盤ツールキット10種 v1.1.1 イメージ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="オイルソン 複合自動旋盤ツールキット10種 v1.1.1 — 公式ページ">
+<meta name="twitter:description" content="CAD不要。機械の前でそのまま計算・修正！オイルソン「複合自動旋盤ツールキット10種 v1.1.1」公式ページ。無料のタップ下穴径表（インチねじ #0-80〜#12-28、PT(Rc)・NPT・PF(G) 1/16〜1）と、PT・NPT の G76 テーパねじ R = ΔZ ÷ 32 の計算方法。BOOTH（¥1,500）・Gumroad（$9.99）・ラピード（韓国 14,900ウォン）で購入できます。">
+<meta name="twitter:image" content="https://auddus22-del.github.io/oilson-cnc-toolkit/assets/og-ja.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://auddus22-del.github.io/oilson-cnc-toolkit/ja/#app",
+   "name": "オイルソン 複合自動旋盤ツールキット10種 v1.1.1",
+   "alternateName": "Oilson Swiss-Type CNC Toolkit 10-in-1",
+   "description": "複合自動旋盤の現場用オフライン計算ツール10種 — 六角座標、Dカット・二面・四角、ノーズR・テーパ、G76 ねじ、エンドミル切削条件、タップ（転造・スパイラル）、切断・溝入れ条件、突き返しドリル、旋削チップブレーカ、素材・材料費。Android APK + PC・iPhone用HTML、シリアル認証後はオフラインで永続使用。",
+   "softwareVersion": "1.1.1",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "CNC machining calculator",
+   "operatingSystem": "Android 7.0+, Windows, macOS, iOS, iPadOS",
+   "inLanguage": "ja",
+   "url": "https://auddus22-del.github.io/oilson-cnc-toolkit/ja/",
+   "image": "https://auddus22-del.github.io/oilson-cnc-toolkit/assets/og-ja.png",
+   "featureList": [
+    "六角座標（G12.1 極座標・C軸6面割り）",
+    "Dカット・二面・四角 座標（G12.1 / Y軸側面ミーリング）",
+    "ノーズR・テーパ（G40 補正・面取り・R円弧）",
+    "ねじ G76（M・PT・NPT・PF・UN、PT/NPT テーパ R=ΔZ÷32）",
+    "エンドミル切削条件（標準/保守的推奨・回転数上限）",
+    "タップ計算機（転造・スパイラル、下穴、M29・G84・G88・G184）",
+    "切断・溝入れ条件（G75 チップブレーカ・中心部2段減速）",
+    "突き返しドリル G1 マクロ（#100〜#104、G98/G99）",
+    "旋削チップブレーカ マクロ（Z+、標準/保守的な S・F）",
+    "素材・材料費（丸棒・六角棒・角棒・比重・単価）"
+   ],
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "ラピード (韓国)",
+     "price": "14900",
+     "priceCurrency": "KRW",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.latpeed.com/products/dvqFN",
+     "category": "Digital download"
+    },
+    {
+     "@type": "Offer",
+     "name": "Gumroad (English)",
+     "price": "9.99",
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://oilsoncnc.gumroad.com/l/swiss-cnc-toolkit",
+     "category": "Digital download"
+    },
+    {
+     "@type": "Offer",
+     "name": "BOOTH (日本語)",
+     "price": "1500",
+     "priceCurrency": "JPY",
+     "availability": "https://schema.org/InStock",
+     "url": "https://oilsoncnc.booth.pm/items/9518212",
+     "category": "Digital download"
+    }
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "오일손 (Oilson)"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Oilson",
+    "url": "https://auddus22-del.github.io/oilson-cnc-toolkit/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://auddus22-del.github.io/oilson-cnc-toolkit/ja/#faq",
+   "inLanguage": "ja",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "ネットのない現場でも使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "はい。10種の計算機はすべてファイル内に入っており、インターネット接続なしで動作します。Android APK にはインターネット権限がそもそもなく、シリアル認証も端末内でオフライン確認されます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Android スマホがなくても使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "はい。PC（Windows・Mac、Chrome/Edge）や iPhone・iPad（Safari）では、PC・iPhone用ロック HTML で同じ10種を使えます。Android スマホでは APK をアプリのように使うのが一番便利です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "正規認証（シリアル）はどうやりますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "起動画面で[機器コードをコピー] → 購入したチャネルのメッセージで機器コード（OS-XXXX-XXXX）を送付 → 発行されたシリアル（ATK-XXXX-XXXX-XXXX）を入力 → [認証する] の順です。1人1台で、APK・HTML・ブラウザごとに機器コードは別に発行されます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "どの機械で使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fanuc 制御の複合自動旋盤基準です。六角計算機には一般（ハンファ・ネクスタン）とノムラのプリセットがあり、タップ計算機はミツビシ・ノムラ正面（G84）、ノムラ クロス（G88・機種により G88.1）、ハンファ クロス（G184）の例コードを表示します。Mコードやサイクル仕様は機種ごとに違うので、機械のマニュアルとドライランで確認してください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "計算結果をそのまま加工に使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "すべての Gコード・座標・切削条件は参考値です。実加工の前に必ずドライラン（シングルブロック・早送りオーバーライド・Z/工具干渉確認）を行ってください。切削条件は複合自動旋盤・オイルクーラント基準の保守的な推奨値です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "価格と購入チャネルは？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "韓国はラピード（Latpeed）14,900ウォン、海外は Gumroad $9.99（英語版）と BOOTH ¥1,500（日本語版）で同じ v1.1.1 を販売しています。構成はシリアルロック APK ＋ PC・iPhone用ロック HTML ＋ 取扱説明書 PDF ＋ 正規認証ガイド TXT です。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="site-header">
+<div class="wrap header-in">
+<a class="brand" href="../"><img src="../assets/favicon.svg" alt="" width="38" height="38"><span>オイルソン <small>SWISS-TYPE CNC TOOLKIT</small></span></a>
+<nav class="topnav" aria-label="メインメニュー"><a href="#tools">計算機10種</a><a href="#tables">下穴径表</a><a href="#g76">G76テーパR</a><a href="#buy">購入</a><a href="#faq">FAQ</a></nav>
+<div class="header-tools">
+<nav class="langs" aria-label="Language"><a href="../" hreflang="ko" lang="ko">한국어</a><a href="../en/" hreflang="en" lang="en">English</a><a href="./" hreflang="ja" lang="ja" aria-current="page">日本語</a></nav>
+<button class="icon-btn" id="themeBtn" type="button" data-to-light="ライト" data-to-dark="ダーク" aria-pressed="false">ライト</button>
+</div>
+</div>
+</header>
+
+<main id="main">
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<span class="hero-badge">v1.1.1 · 計算機10種 · オフライン · Android APK + PC・iPhone用HTML</span>
+<h1>CAD不要。<span class="hl">機械の前でそのまま計算・修正！</span></h1>
+<p class="lead">オイルソン（Oilson）<strong>複合自動旋盤ツールキット10種</strong> — 六角座標から G76 ねじ、タップ、突き返しドリル、旋削チップブレーカ、素材・材料費まで。値を変えると座標表と Gコードがその場で出直します。複合自動旋盤 11年の現場で使う順番のまま作りました。</p>
+<ul class="checks"><li>Android APK と PC・iPhone用HTML で同じ10種</li><li>シリアル認証のあとはネット不要で永続使用</li><li>入力値は端末の外に出ません（APKはインターネット権限なし）</li></ul>
+<div class="cta-row">
+<a class="btn btn-primary" href="https://oilsoncnc.booth.pm/items/9518212" target="_blank" rel="noopener">BOOTHで購入 — ¥1,500 →</a>
+<a class="btn btn-ghost" href="#tables">無料タップ下穴径表を見る ↓</a>
+</div>
+</div>
+<figure class="hero-fig">
+<img src="../assets/oilson-toolkit-v1.1.1.png" width="1000" height="750" alt="オイルソン 複合自動旋盤ツールキット10種 v1.1.1 イメージ" fetchpriority="high">
+<figcaption>複合自動旋盤ツールキット10種 v1.1.1（韓国語版カバー画像）</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="section alt" id="buy">
+<div class="wrap">
+<span class="eyebrow">公式購入</span>
+<h2>3か国の公式購入 — どのチャネルでも同じ v1.1.1・10種</h2>
+<p class="sub">価格は各チャネルの現地通貨表示です。購入後のZIP 1個に、シリアルロック APK・PC/iPhone用ロック HTML・取扱説明書 PDF・正規認証ガイド TXT が入っています。</p>
+<div class="buy-grid">
+<a class="buy-card featured" href="https://oilsoncnc.booth.pm/items/9518212" target="_blank" rel="noopener">
+<span class="pick">おすすめ</span>
+<span class="flag" aria-hidden="true">🇯🇵</span>
+<span class="region">日本 · 日本語</span>
+<span class="platform">BOOTH</span>
+<span class="what">オイルソン 複合自動旋盤ツールキット10種 v1.1.1（日本語版）</span>
+<span class="price">¥1,500</span>
+<span class="go">BOOTHで購入 →</span>
+</a>
+<a class="buy-card" href="https://oilsoncnc.gumroad.com/l/swiss-cnc-toolkit" target="_blank" rel="noopener">
+
+<span class="flag" aria-hidden="true">🇺🇸</span>
+<span class="region">海外 · English</span>
+<span class="platform">Gumroad</span>
+<span class="what">Oilson Swiss-Type CNC Toolkit 10-in-1 v1.1.1（英語版）</span>
+<span class="price">$9.99</span>
+<span class="go">Gumroadで購入 →</span>
+</a>
+<a class="buy-card" href="https://www.latpeed.com/products/dvqFN" target="_blank" rel="noopener">
+
+<span class="flag" aria-hidden="true">🇰🇷</span>
+<span class="region">韓国 · 한국어</span>
+<span class="platform">ラピード (Latpeed)</span>
+<span class="what">자동복합선반 툴킷 10종 v1.1.1（韓国語版）</span>
+<span class="price">14,900원</span>
+<span class="go">ラピードで購入 →</span>
+</a>
+</div>
+<p class="buy-note">認証の流れ：起動画面の機器コード（OS-XXXX-XXXX）を購入先のメッセージへ送ると、その端末専用のシリアル（ATK-XXXX-XXXX-XXXX）を発行します。1人1台。APK・HTML・ブラウザごとに機器コードは別です。認証後はネットなしで期間制限なく使えます。</p>
+</div>
+</section>
+
+<section class="section" id="tools">
+<div class="wrap">
+<span class="eyebrow">計算機10種</span>
+<h2>10種の計算機をひと目で</h2>
+<p class="sub">現場でつまずく10か所を、1つのオフライン・ツールキットにまとめました。どの計算機も標準推奨と保守的推奨を並べて表示します。</p>
+<div class="tools-grid">
+<article class="tool">
+<div class="num">01</div>
+<h3>六角座標</h3>
+<p>外周/内径（レンチフラット）六角の座標表と G12.1 極座標・C軸6面割り Gコード。角の耳（マウスイヤー）干渉計算、面取り、1〜3パス、ノムラ プリセット。</p>
+<div class="tags"><span class="tag">G12.1</span><span class="tag">C軸6面</span><span class="tag">1〜3パス</span></div>
+</article>
+<article class="tool">
+<div class="num">02</div>
+<h3>Dカット・二面・四角</h3>
+<p>Dカット（1面）・二面・四角（4面）の外周/内径座標。G12.1 正面 / Y軸側面ミーリング（C割り）、被削材別の推奨 S・F。</p>
+<div class="tags"><span class="tag">Dカット</span><span class="tag">二面</span><span class="tag">四角</span></div>
+</article>
+<article class="tool">
+<div class="num">03</div>
+<h3>ノーズR・テーパ</h3>
+<p>インサート ノーズR 補正（旋削・バック旋削・ボーリング）、テーパ・面取り（C）・R 円弧を X/Z 絶対値と X/W 増分 Gコードで。</p>
+<div class="tags"><span class="tag">G40</span><span class="tag">ノーズR</span><span class="tag">テーパ</span></div>
+</article>
+<article class="tool">
+<div class="num">04</div>
+<h3>ねじ（G76）</h3>
+<p>M・PT・NPT・PF・UN の外周/内径ねじを2行 G76 コードで。1回目切込み Q・最小切込み・仕上げ取り代、仕上げ Q=P オプション、PT/NPT テーパ R=ΔZ÷32 を自動計算。</p>
+<div class="tags"><span class="tag">G76</span><span class="tag">PT・NPTテーパ</span><span class="tag">仕上げ Q=P</span></div>
+</article>
+<article class="tool">
+<div class="num">05</div>
+<h3>エンドミル切削条件</h3>
+<p>被削材12種、径・刃数・フルスロット、標準/保守的推奨（Vc・fz・RPM・送り）、最高回転数上限、Gコード1行。</p>
+<div class="tags"><span class="tag">Vc</span><span class="tag">fz</span><span class="tag">回転数上限</span></div>
+</article>
+<article class="tool">
+<div class="num">06</div>
+<h3>タップ計算機</h3>
+<p>M・インチ（#）・UN・PT・NPT・PF・直接入力、転造タップ/スパイラルタップ、被削材11種、下穴・回転数・送り（G99/G98）、M29・G84・G80、ノムラ G88/G88.1、ハンファ G184。</p>
+<div class="tags"><span class="tag">転造タップ</span><span class="tag">スパイラル</span><span class="tag">下穴</span></div>
+</article>
+<article class="tool">
+<div class="num">07</div>
+<h3>切断・溝入れ条件</h3>
+<p>切断/外周溝の Vc・送り推奨、G50 回転数上限、G75 チップブレーカ（突き返し）切断＋中心部2段減速。インサート幅 1.5〜4.0。</p>
+<div class="tags"><span class="tag">G75</span><span class="tag">切断</span><span class="tag">2段減速</span></div>
+</article>
+<article class="tool">
+<div class="num">08</div>
+<h3>突き返しドリル</h3>
+<p>小径クロス X / 正面 Z ドリル用 G1 マクロ。#100〜#104 の5つの値、G98/G99、予想加工時間・ステップ表示。</p>
+<div class="tags"><span class="tag">G1 マクロ</span><span class="tag">クロス X</span><span class="tag">正面 Z</span></div>
+</article>
+<article class="tool">
+<div class="num">09</div>
+<h3>旋削チップブレーカ</h3>
+<p>Z+ 切込み、目標到達→後退→目標待機のマクロ。材質10種・外径・片側切込み量から標準/保守的な S・F を推奨。</p>
+<div class="tags"><span class="tag">Z+ 切込み</span><span class="tag">チップブレーカ</span><span class="tag">IF 目標超過防止</span></div>
+</article>
+<article class="tool">
+<div class="num">10</div>
+<h3>素材・材料費</h3>
+<p>丸棒・六角棒・角棒、材質11種の比重・単価。1本あたりの個数、1個あたり実材料費、必要本数、材料費合計。</p>
+<div class="tags"><span class="tag">丸棒</span><span class="tag">六角棒</span><span class="tag">見積材料費</span></div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="section alt" id="tables">
+<div class="wrap">
+<span class="eyebrow">無料リファレンス</span>
+<h2>無料タップ下穴径表 — インチねじ（#0〜#12）・PT(Rc)・NPT・PF(G)</h2>
+<p class="sub">現場でいちばん引く下穴径表を無料公開しています。検索欄に「1/4」「#6」「NPT」などと入力すると、3つの表からすぐ探せます。</p>
+<div class="filter-bar">
+<label for="tapFilter">規格を検索</label>
+<input type="search" id="tapFilter" name="tapFilter" autocomplete="off" spellcheck="false" placeholder="例）1/4、#6-32、NPT 1/2、PF 3/8" aria-label="規格を検索">
+<span class="filter-count" id="filterCount" data-msg="{total}規格中 {n}件を表示"></span>
+</div>
+<p class="filter-empty" id="filterEmpty" hidden>該当する規格がありません。「1/4」「#8」「PT 1/8」などで検索してください。</p>
+<div class="table-card ">
+<h3>1. インチねじ タップ下穴径表（#0-80 〜 #12-28・UNC/UNF）</h3>
+<p class="cap">インチ番手ねじ（機械ねじ）— 切削タップは 65〜75% ねじ山の標準ドリル、転造タップは参考値</p>
+<div class="table-wrap">
+<table class="tap-table">
+<thead><tr><th>呼び</th><th>外径 d (mm)</th><th>山数 (TPI)</th><th>ピッチ P (mm)</th><th>切削タップ下穴 Ø（標準ドリル）</th><th>転造タップ下穴 参考 (mm)</th></tr></thead>
+<tbody>
+<tr data-key="#0-80 UNF #0-80 1.524 80 0.318 1.19 3/64″ 1.38"><td class="size">#0-80 UNF</td><td class="n">1.524</td><td class="n">80</td><td class="n">0.318</td><td class="hole">1.19 <span class="drill">(3/64″)</span></td><td class="n">1.38</td></tr>
+<tr data-key="#1-64 UNC #1-64 1.854 64 0.397 1.51 #53 1.68"><td class="size">#1-64 UNC</td><td class="n">1.854</td><td class="n">64</td><td class="n">0.397</td><td class="hole">1.51 <span class="drill">(#53)</span></td><td class="n">1.68</td></tr>
+<tr data-key="#1-72 UNF #1-72 1.854 72 0.353 1.51 #53 1.70"><td class="size">#1-72 UNF</td><td class="n">1.854</td><td class="n">72</td><td class="n">0.353</td><td class="hole">1.51 <span class="drill">(#53)</span></td><td class="n">1.70</td></tr>
+<tr data-key="#2-56 UNC #2-56 2.184 56 0.454 1.78 #50 1.98"><td class="size">#2-56 UNC</td><td class="n">2.184</td><td class="n">56</td><td class="n">0.454</td><td class="hole">1.78 <span class="drill">(#50)</span></td><td class="n">1.98</td></tr>
+<tr data-key="#2-64 UNF #2-64 2.184 64 0.397 1.78 #50 2.01"><td class="size">#2-64 UNF</td><td class="n">2.184</td><td class="n">64</td><td class="n">0.397</td><td class="hole">1.78 <span class="drill">(#50)</span></td><td class="n">2.01</td></tr>
+<tr data-key="#3-48 UNC #3-48 2.515 48 0.529 1.99 #47 2.28"><td class="size">#3-48 UNC</td><td class="n">2.515</td><td class="n">48</td><td class="n">0.529</td><td class="hole">1.99 <span class="drill">(#47)</span></td><td class="n">2.28</td></tr>
+<tr data-key="#3-56 UNF #3-56 2.515 56 0.454 2.08 #45 2.31"><td class="size">#3-56 UNF</td><td class="n">2.515</td><td class="n">56</td><td class="n">0.454</td><td class="hole">2.08 <span class="drill">(#45)</span></td><td class="n">2.31</td></tr>
+<tr data-key="#4-40 UNC #4-40 2.845 40 0.635 2.26 #43 2.56"><td class="size">#4-40 UNC</td><td class="n">2.845</td><td class="n">40</td><td class="n">0.635</td><td class="hole">2.26 <span class="drill">(#43)</span></td><td class="n">2.56</td></tr>
+<tr data-key="#4-48 UNF #4-48 2.845 48 0.529 2.37 #42 2.61"><td class="size">#4-48 UNF</td><td class="n">2.845</td><td class="n">48</td><td class="n">0.529</td><td class="hole">2.37 <span class="drill">(#42)</span></td><td class="n">2.61</td></tr>
+<tr data-key="#5-40 UNC #5-40 3.175 40 0.635 2.58 #38 2.89"><td class="size">#5-40 UNC</td><td class="n">3.175</td><td class="n">40</td><td class="n">0.635</td><td class="hole">2.58 <span class="drill">(#38)</span></td><td class="n">2.89</td></tr>
+<tr data-key="#5-44 UNF #5-44 3.175 44 0.577 2.64 #37 2.92"><td class="size">#5-44 UNF</td><td class="n">3.175</td><td class="n">44</td><td class="n">0.577</td><td class="hole">2.64 <span class="drill">(#37)</span></td><td class="n">2.92</td></tr>
+<tr data-key="#6-32 UNC #6-32 3.505 32 0.794 2.71 #36 3.15"><td class="size">#6-32 UNC</td><td class="n">3.505</td><td class="n">32</td><td class="n">0.794</td><td class="hole">2.71 <span class="drill">(#36)</span></td><td class="n">3.15</td></tr>
+<tr data-key="#6-40 UNF #6-40 3.505 40 0.635 2.87 #33 3.22"><td class="size">#6-40 UNF</td><td class="n">3.505</td><td class="n">40</td><td class="n">0.635</td><td class="hole">2.87 <span class="drill">(#33)</span></td><td class="n">3.22</td></tr>
+<tr data-key="#8-32 UNC #8-32 4.166 32 0.794 3.45 #29 3.81"><td class="size">#8-32 UNC</td><td class="n">4.166</td><td class="n">32</td><td class="n">0.794</td><td class="hole">3.45 <span class="drill">(#29)</span></td><td class="n">3.81</td></tr>
+<tr data-key="#8-36 UNF #8-36 4.166 36 0.706 3.45 #29 3.85"><td class="size">#8-36 UNF</td><td class="n">4.166</td><td class="n">36</td><td class="n">0.706</td><td class="hole">3.45 <span class="drill">(#29)</span></td><td class="n">3.85</td></tr>
+<tr data-key="#10-24 UNC #10-24 4.826 24 1.058 3.80 #25 4.35"><td class="size">#10-24 UNC</td><td class="n">4.826</td><td class="n">24</td><td class="n">1.058</td><td class="hole">3.80 <span class="drill">(#25)</span></td><td class="n">4.35</td></tr>
+<tr data-key="#10-32 UNF #10-32 4.826 32 0.794 4.04 #21 4.47"><td class="size">#10-32 UNF</td><td class="n">4.826</td><td class="n">32</td><td class="n">0.794</td><td class="hole">4.04 <span class="drill">(#21)</span></td><td class="n">4.47</td></tr>
+<tr data-key="#12-24 UNC #12-24 5.486 24 1.058 4.50 #16 5.01"><td class="size">#12-24 UNC</td><td class="n">5.486</td><td class="n">24</td><td class="n">1.058</td><td class="hole">4.50 <span class="drill">(#16)</span></td><td class="n">5.01</td></tr>
+<tr data-key="#12-28 UNF #12-28 5.486 28 0.907 4.62 #14 5.08"><td class="size">#12-28 UNF</td><td class="n">5.486</td><td class="n">28</td><td class="n">0.907</td><td class="hole">4.62 <span class="drill">(#14)</span></td><td class="n">5.08</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">切削タップ下穴は標準ドリルを mm に換算した値です（例：#6-32 → #36 = 2.71 mm）。転造タップは D − 0.45P の近似値で、材質・硬さにより成形高さが変わるため、初品はねじゲージで確認してください。ツールキットのタップ計算機は同じ値を小数第2位で四捨五入して表示します（例：#5-40 → 2.60、#10-32 → 4.05）。</p>
+</div>
+<h3>2. PT(Rc)・NPT・PF(G) 下穴径表（1/16″ 〜 1″）</h3>
+<div class="table-card ">
+<h3>PT (Rc)</h3>
+<p class="cap">PT (Rc) — JIS B 0203・ISO 7-1、55°、テーパ 1:16 · ストレート下穴（リーマなし）</p>
+<div class="table-wrap">
+<table class="tap-table">
+<thead><tr><th>呼び</th><th>山数</th><th>ピッチ P (mm)</th><th>外径 d (mm)</th><th>下穴 Ø (mm)</th><th>メーカー推奨範囲 (mm)</th></tr></thead>
+<tbody>
+<tr data-key="PT 1/16-28 Rc 1/16-28 R 1/16-28 28 0.907 7.723 6.2 6.1–6.2"><td class="size">PT 1/16-28</td><td class="n">28</td><td class="n">0.907</td><td class="n">7.723</td><td class="hole">6.2</td><td class="n">6.1–6.2</td></tr>
+<tr data-key="PT 1/8-28 Rc 1/8-28 R 1/8-28 28 0.907 9.728 8.4 8.1–8.2"><td class="size">PT 1/8-28</td><td class="n">28</td><td class="n">0.907</td><td class="n">9.728</td><td class="hole">8.4</td><td class="n">8.1–8.2</td></tr>
+<tr data-key="PT 1/4-19 Rc 1/4-19 R 1/4-19 19 1.337 13.157 11.2 10.7–10.9"><td class="size">PT 1/4-19</td><td class="n">19</td><td class="n">1.337</td><td class="n">13.157</td><td class="hole">11.2</td><td class="n">10.7–10.9</td></tr>
+<tr data-key="PT 3/8-19 Rc 3/8-19 R 3/8-19 19 1.337 16.662 14.7 14.2–14.4"><td class="size">PT 3/8-19</td><td class="n">19</td><td class="n">1.337</td><td class="n">16.662</td><td class="hole">14.7</td><td class="n">14.2–14.4</td></tr>
+<tr data-key="PT 1/2-14 Rc 1/2-14 R 1/2-14 14 1.814 20.955 18.2 17.6–17.9"><td class="size">PT 1/2-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">20.955</td><td class="hole">18.2</td><td class="n">17.6–17.9</td></tr>
+<tr data-key="PT 3/4-14 Rc 3/4-14 R 3/4-14 14 1.814 26.441 23.6 23.0–23.3"><td class="size">PT 3/4-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">26.441</td><td class="hole">23.6</td><td class="n">23.0–23.3</td></tr>
+<tr data-key="PT 1-11 Rc 1-11 R 1-11 11 2.309 33.249 29.7 29.0–29.3"><td class="size">PT 1-11</td><td class="n">11</td><td class="n">2.309</td><td class="n">33.249</td><td class="hole">29.7</td><td class="n">29.0–29.3</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">「下穴」はツールキット タップ計算機 v1.1.1 の既定値（ストレート穴・リーマなし）、「メーカー推奨範囲」は YAMAWA カタログのリーマ有無の値です。資料により 0.1〜0.4 mm 差がありますが、どちらでも構いません。初品はねじゲージで確認してください。</p>
+</div>
+<div class="table-card ">
+<h3>NPT</h3>
+<p class="cap">NPT — ASME B1.20.1、60°、テーパ 1:16 · ストレート下穴（リーマなし）</p>
+<div class="table-wrap">
+<table class="tap-table">
+<thead><tr><th>呼び</th><th>山数</th><th>ピッチ P (mm)</th><th>外径 d (mm)</th><th>下穴 Ø (mm)</th><th>米国チャート参考（リーマなし）</th></tr></thead>
+<tbody>
+<tr data-key="NPT 1/16-27  27 0.941 7.938 6.2 C 6.15 / D 6.25"><td class="size">NPT 1/16-27</td><td class="n">27</td><td class="n">0.941</td><td class="n">7.938</td><td class="hole">6.2</td><td class="n">C 6.15 / D 6.25</td></tr>
+<tr data-key="NPT 1/8-27  27 0.941 10.287 8.5 Q 8.43"><td class="size">NPT 1/8-27</td><td class="n">27</td><td class="n">0.941</td><td class="n">10.287</td><td class="hole">8.5</td><td class="n">Q 8.43</td></tr>
+<tr data-key="NPT 1/4-18  18 1.411 13.716 11.1 7/16″ 11.11"><td class="size">NPT 1/4-18</td><td class="n">18</td><td class="n">1.411</td><td class="n">13.716</td><td class="hole">11.1</td><td class="n">7/16″ 11.11</td></tr>
+<tr data-key="NPT 3/8-18  18 1.411 17.145 14.5 9/16″ 14.29"><td class="size">NPT 3/8-18</td><td class="n">18</td><td class="n">1.411</td><td class="n">17.145</td><td class="hole">14.5</td><td class="n">9/16″ 14.29</td></tr>
+<tr data-key="NPT 1/2-14  14 1.814 21.336 17.9 45/64″ 17.86"><td class="size">NPT 1/2-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">21.336</td><td class="hole">17.9</td><td class="n">45/64″ 17.86</td></tr>
+<tr data-key="NPT 3/4-14  14 1.814 26.670 23.4 29/32″ 23.02"><td class="size">NPT 3/4-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">26.670</td><td class="hole">23.4</td><td class="n">29/32″ 23.02</td></tr>
+<tr data-key="NPT 1-11.5  11.5 2.209 33.401 29.4 1-9/64″ 28.97"><td class="size">NPT 1-11.5</td><td class="n">11.5</td><td class="n">2.209</td><td class="n">33.401</td><td class="hole">29.4</td><td class="n">1-9/64″ 28.97</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">米国チャートでは 1/16 NPT は Letter C（6.15 mm）または D（6.25 mm）、1/8 NPT は Q（8.43 mm）が標準です。テーパリーマを先に使う場合はより小さいドリル（A 5.94、21/64″ 8.33 など）で下穴を開けます。NPT と PT(Rc) は山の角度（60°/55°）が違い互換性はありません。</p>
+</div>
+<div class="table-card ">
+<h3>PF (G)</h3>
+<p class="cap">PF (G) — JIS B 0202・ISO 228-1、55°、平行ねじ · ストレート下穴</p>
+<div class="table-wrap">
+<table class="tap-table">
+<thead><tr><th>呼び</th><th>山数</th><th>ピッチ P (mm)</th><th>外径 d (mm)</th><th>下穴 Ø (mm)</th><th>内径 D1 範囲 (mm)</th></tr></thead>
+<tbody>
+<tr data-key="PF 1/16-28 G 1/16-28 28 0.907 7.723 6.8 6.561–6.843"><td class="size">PF 1/16-28</td><td class="n">28</td><td class="n">0.907</td><td class="n">7.723</td><td class="hole">6.8</td><td class="n">6.561–6.843</td></tr>
+<tr data-key="PF 1/8-28 G 1/8-28 28 0.907 9.728 8.8 8.566–8.848"><td class="size">PF 1/8-28</td><td class="n">28</td><td class="n">0.907</td><td class="n">9.728</td><td class="hole">8.8</td><td class="n">8.566–8.848</td></tr>
+<tr data-key="PF 1/4-19 G 1/4-19 19 1.337 13.157 11.8 11.445–11.890"><td class="size">PF 1/4-19</td><td class="n">19</td><td class="n">1.337</td><td class="n">13.157</td><td class="hole">11.8</td><td class="n">11.445–11.890</td></tr>
+<tr data-key="PF 3/8-19 G 3/8-19 19 1.337 16.662 15.2 14.950–15.395"><td class="size">PF 3/8-19</td><td class="n">19</td><td class="n">1.337</td><td class="n">16.662</td><td class="hole">15.2</td><td class="n">14.950–15.395</td></tr>
+<tr data-key="PF 1/2-14 G 1/2-14 14 1.814 20.955 19.0 18.631–19.172"><td class="size">PF 1/2-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">20.955</td><td class="hole">19.0</td><td class="n">18.631–19.172</td></tr>
+<tr data-key="PF 3/4-14 G 3/4-14 14 1.814 26.441 24.5 24.117–24.658"><td class="size">PF 3/4-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">26.441</td><td class="hole">24.5</td><td class="n">24.117–24.658</td></tr>
+<tr data-key="PF 1-11 G 1-11 11 2.309 33.249 30.8 30.291–30.931"><td class="size">PF 1-11</td><td class="n">11</td><td class="n">2.309</td><td class="n">33.249</td><td class="hole">30.8</td><td class="n">30.291–30.931</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">PF (G) は平行ねじで、ISO 228-1 の内径（D1）範囲に入るドリルを使います。表の下穴はその範囲から選んだ標準ドリルです（例：G1/4 → 11.8 mm）。</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="g76">
+<div class="wrap">
+<span class="eyebrow">G76 テーパ</span>
+<h2>PT・NPT の G76 テーパ — R = ΔZ ÷ 32 自動計算の考え方</h2>
+<p>PT(Rc)・NPT のテーパは<strong>直径で 1:16</strong> です。半径ではその半分なので、軸方向の移動量 ΔZ に対する半径の変化は ΔZ ÷ 32 になります。Fanuc 2行 G76 の <code>R</code> は開始点と終了点の<strong>半径差</strong>を指令する値なので、移動量が分かれば R は自動で決まります。</p>
+<div class="formula">R = ΔZ ÷ 32 <span class="small-note">(ΔZ = |終了 Z − 開始 Z|)</span></div>
+<ol class="steps">
+<li><strong>開始 Z</strong>（リードイン含む）と<strong>終了 Z</strong> を決める → <code>ΔZ = |終了 Z − 開始 Z|</code></li><li><code>R = ΔZ ÷ 32</code> — 小数第3位で四捨五入</li><li>R の符号 — 内径 X+・Z+ 加工の例では <code>+R</code>、外径ねじは <code>−R</code>。進入方向や Z 軸の座標系で逆になることがあるので、ドライランで確認してください。</li><li>ねじ山高さ <code>P = 0.64 × ピッチ</code>（55°：PT・PF）、<code>0.65 × ピッチ</code>（60°：NPT・M）— μm 単位で G76 の2ブロック目 <code>P</code> に記入します。</li>
+</ol>
+<div class="example">
+<h3>例 — PT 1/2-14 内径ねじ、Z+ 加工</h3>
+<div class="given"><div><b>呼び外径 D</b> 20.955 mm</div><div><b>ピッチ P</b> 1.814 mm（14山）</div><div><b>内径目標 X</b> 18.631 mm（管端の内径 D1、JIS B 0203）</div><div><b>下穴</b> Ø18.2 mm</div><div><b>開始 Z → 終了 Z</b> −2.0 → 12.0（リードイン 2 mm 含む）</div><div><b>ΔZ（加工距離）</b> 14.0 mm</div><div><b>R = ΔZ ÷ 32</b> 14.0 ÷ 32 = 0.438 mm</div><div><b>山高さ P</b> 0.64 × 1.814 = 1.161 → P1161</div></div>
+<pre class="code">G76 P020055 Q50 R0.020 ;
+G76 X18.631 Z12.000 R0.438 P1161 Q150 F1.814 ;</pre>
+<p class="small-note">P020055 = 仕上げ繰り返し 02回・面取り（開始）00・ねじ角 55°。Q50 は最小切込み、2行目の Q150 は1回目の切込み（μm）です。同じ条件をツールキットの G76 計算機に入れると、この2行がそのまま出ます。例は内径 X+ なので R は +0.438 です。</p>
+</div>
+<h3>ΔZ 移動量別 R 早見表（1:16 テーパ）</h3>
+<div class="table-wrap" style="max-width:520px">
+<table class="tap-table" style="min-width:320px">
+<thead><tr><th>加工距離 ΔZ (mm)</th><th>R (mm)</th></tr></thead>
+<tbody>
+<tr><td class="n">5</td><td class="hole">0.156</td></tr>
+<tr><td class="n">8</td><td class="hole">0.250</td></tr>
+<tr><td class="n">10</td><td class="hole">0.313</td></tr>
+<tr><td class="n">12</td><td class="hole">0.375</td></tr>
+<tr><td class="n">12.7</td><td class="hole">0.397</td></tr>
+<tr><td class="n">14</td><td class="hole">0.438</td></tr>
+<tr><td class="n">15</td><td class="hole">0.469</td></tr>
+<tr><td class="n">16</td><td class="hole">0.500</td></tr>
+<tr><td class="n">20</td><td class="hole">0.625</td></tr>
+<tr><td class="n">25</td><td class="hole">0.781</td></tr>
+<tr><td class="n">30</td><td class="hole">0.938</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">表の R は ΔZ ÷ 32 を小数第3位で四捨五入した値です。例：NPT 1/4-18 を 12 mm 加工すると R = 0.375 mm。</p>
+<div class="caution"><p style="margin:0">⚠ 例は Fanuc 複合自動旋盤の参考値です。実加工の前に必ずドライラン（シングルブロック・早送りオーバーライド・Z/工具干渉確認）で R の符号と座標を確認してください。</p></div>
+</div>
+</section>
+
+<section class="section alt" id="why">
+<div class="wrap">
+<span class="eyebrow">Why Oilson</span>
+<h2>このツールキットの違い</h2>
+<div class="why-grid">
+<div class="why"><b>複合自動旋盤基準</b><span>ミーリング最高回転数上限、オイルクーラント基準の保守的 Vc、ライブツール T4600〜T4800、MAIN/SUB の Z 方向、ノムラ Mコード（M24/M83 など）まで反映。</span></div>
+<div class="why"><b>標準と保守的を並べて表示</b><span>標準推奨と保守的推奨を並べて見せ、ボタン1回でマクロ・Gコードに適用します。</span></div>
+<div class="why"><b>ミス防止の警告</b><span>工具が二面幅より大きいと警告、後退量 ≥ 切込み量で警告、G99/G98 の単位不一致で警告、目標超過防止（IF [ #104 GT #101 ] THEN #104 = #101）。</span></div>
+<div class="why"><b>入力値の自動保存・完全オフライン</b><span>計算機を閉じても直前の入力値が残ります。認証後はアカウント・ログイン・サブスクなしで端末内だけ動作し、APK にはインターネット権限がありません。</span></div>
+</div>
+<div class="caution">
+<h3>⚠ 必ずお読みください（現場の注意）</h3>
+<p>すべての Gコード・座標・切削条件は Fanuc 複合自動旋盤基準の参考値です。実加工の前に必ずドライラン（シングルブロック・早送りオーバーライド・Z/工具干渉確認）で確認してください。</p><p>ノムラのクロスタップは機種により G88 または G88.1 の場合があり、ハンファのクロスタップ G184 の D 値は底のドウェル時間（秒）です。タップサイクルの R（絶対/増分）、M29・G84、C軸クランプ・回転工具 Mコードは機種ごとに違うので、機械のマニュアルに従ってください。</p><p>切削条件は複合自動旋盤・オイルクーラント基準の保守的な推奨値で、材質・工具・剛性によって変わります。材料単価・比重は参考値なので、見積前に実際の仕入単価へ変更して入力してください。</p><p>このページの無料下穴径表は JIS・ISO・ASME 規格とタップメーカーカタログを照合した参考値です。初品は必ずねじゲージで確認してください。</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="faq">
+<div class="wrap">
+<span class="eyebrow">FAQ</span>
+<h2>よくある質問</h2>
+<div class="faq">
+<details open>
+<summary>ネットのない現場でも使えますか？</summary>
+<p class="a">はい。10種の計算機はすべてファイル内に入っており、インターネット接続なしで動作します。Android APK にはインターネット権限がそもそもなく、シリアル認証も端末内でオフライン確認されます。</p>
+</details>
+<details>
+<summary>Android スマホがなくても使えますか？</summary>
+<p class="a">はい。PC（Windows・Mac、Chrome/Edge）や iPhone・iPad（Safari）では、PC・iPhone用ロック HTML で同じ10種を使えます。Android スマホでは APK をアプリのように使うのが一番便利です。</p>
+</details>
+<details>
+<summary>正規認証（シリアル）はどうやりますか？</summary>
+<p class="a">起動画面で[機器コードをコピー] → 購入したチャネルのメッセージで機器コード（OS-XXXX-XXXX）を送付 → 発行されたシリアル（ATK-XXXX-XXXX-XXXX）を入力 → [認証する] の順です。1人1台で、APK・HTML・ブラウザごとに機器コードは別に発行されます。</p>
+</details>
+<details>
+<summary>どの機械で使えますか？</summary>
+<p class="a">Fanuc 制御の複合自動旋盤基準です。六角計算機には一般（ハンファ・ネクスタン）とノムラのプリセットがあり、タップ計算機はミツビシ・ノムラ正面（G84）、ノムラ クロス（G88・機種により G88.1）、ハンファ クロス（G184）の例コードを表示します。Mコードやサイクル仕様は機種ごとに違うので、機械のマニュアルとドライランで確認してください。</p>
+</details>
+<details>
+<summary>計算結果をそのまま加工に使えますか？</summary>
+<p class="a">すべての Gコード・座標・切削条件は参考値です。実加工の前に必ずドライラン（シングルブロック・早送りオーバーライド・Z/工具干渉確認）を行ってください。切削条件は複合自動旋盤・オイルクーラント基準の保守的な推奨値です。</p>
+</details>
+<details>
+<summary>価格と購入チャネルは？</summary>
+<p class="a">韓国はラピード（Latpeed）14,900ウォン、海外は Gumroad $9.99（英語版）と BOOTH ¥1,500（日本語版）で同じ v1.1.1 を販売しています。構成はシリアルロック APK ＋ PC・iPhone用ロック HTML ＋ 取扱説明書 PDF ＋ 正規認証ガイド TXT です。</p>
+</details>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-links">
+<a href="../" hreflang="ko" lang="ko">한국어</a>
+<a href="../en/" hreflang="en" lang="en">English</a>
+<a href="./" hreflang="ja" lang="ja">日本語</a>
+<a href="../sitemap.xml">sitemap.xml</a>
+<a href="https://www.latpeed.com/products/dvqFN" target="_blank" rel="noopener">Latpeed</a>
+<a href="https://oilsoncnc.gumroad.com/l/swiss-cnc-toolkit" target="_blank" rel="noopener">Gumroad</a>
+<a href="https://oilsoncnc.booth.pm/items/9518212" target="_blank" rel="noopener">BOOTH</a>
+</div>
+<p>© 2026 オイルソン（Oilson）· 複合自動旋盤ツールキット10種 v1.1.1。このページの無料下穴径表は、JIS・ISO・ASME 規格とタップメーカー（YAMAWA・OSG）カタログを照合して整理した参考値です。</p>
+<p>すべての Gコード・座標・切削条件は Fanuc 複合自動旋盤基準の参考値です。実加工前にドライランと機械マニュアルの確認が必要です。加工結果の責任は加工者ご本人にあります。</p>
+<a class="to-top" href="#top">↑ ページ上部へ</a>
+</div>
+</footer>
+</body>
+</html>

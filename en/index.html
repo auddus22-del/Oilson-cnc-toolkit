@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oilson Swiss-Type CNC Toolkit 10-in-1 v1.1.1 — Tap Drill Chart (Number, PT/Rc, NPT, PF/G) &amp; G76 Taper R</title>
+<meta name="description" content="No CAD desk needed — calculate &amp; edit right at the machine! Official page for the Oilson Swiss-Type CNC Toolkit 10-in-1 v1.1.1: free tap drill charts for number screws #0-80 to #12-28, PT (Rc), NPT and PF (G) 1/16″–1″, and the G76 taper R = ΔZ/32 method. Buy on Gumroad ($9.99), Latpeed (Korea) or BOOTH (Japan).">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="오일손 (Oilson)">
+<link rel="canonical" href="https://auddus22-del.github.io/oilson-cnc-toolkit/en/">
+<link rel="alternate" hreflang="ko" href="https://auddus22-del.github.io/oilson-cnc-toolkit/">
+<link rel="alternate" hreflang="en" href="https://auddus22-del.github.io/oilson-cnc-toolkit/en/">
+<link rel="alternate" hreflang="ja" href="https://auddus22-del.github.io/oilson-cnc-toolkit/ja/">
+<link rel="alternate" hreflang="x-default" href="https://auddus22-del.github.io/oilson-cnc-toolkit/">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('oilson-theme');if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oilson Swiss-Type CNC Toolkit">
+<meta property="og:title" content="Oilson Swiss-Type CNC Toolkit 10-in-1 v1.1.1 — official page">
+<meta property="og:description" content="No CAD desk needed — calculate &amp; edit right at the machine! Official page for the Oilson Swiss-Type CNC Toolkit 10-in-1 v1.1.1: free tap drill charts for number screws #0-80 to #12-28, PT (Rc), NPT and PF (G) 1/16″–1″, and the G76 taper R = ΔZ/32 method. Buy on Gumroad ($9.99), Latpeed (Korea) or BOOTH (Japan).">
+<meta property="og:url" content="https://auddus22-del.github.io/oilson-cnc-toolkit/en/">
+<meta property="og:image" content="https://auddus22-del.github.io/oilson-cnc-toolkit/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Oilson Swiss-Type CNC Toolkit 10-in-1 v1.1.1 cover image">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Oilson Swiss-Type CNC Toolkit 10-in-1 v1.1.1 — official page">
+<meta name="twitter:description" content="No CAD desk needed — calculate &amp; edit right at the machine! Official page for the Oilson Swiss-Type CNC Toolkit 10-in-1 v1.1.1: free tap drill charts for number screws #0-80 to #12-28, PT (Rc), NPT and PF (G) 1/16″–1″, and the G76 taper R = ΔZ/32 method. Buy on Gumroad ($9.99), Latpeed (Korea) or BOOTH (Japan).">
+<meta name="twitter:image" content="https://auddus22-del.github.io/oilson-cnc-toolkit/assets/og-en.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://auddus22-del.github.io/oilson-cnc-toolkit/en/#app",
+   "name": "Oilson Swiss-Type CNC Toolkit 10-in-1 v1.1.1",
+   "alternateName": "자동복합선반 툴킷 10종 (오일손)",
+   "description": "Offline shop-floor calculator toolkit for Swiss-type CNC lathes: hex coordinates, D-cut/2-flat/square, nose R and taper, G76 threads, end mill cutting data, tap (roll/spiral), cut-off and grooving, peck-drilling macro, turning chip-break macro, material cost. Android APK + PC/iPhone HTML, activated once with a serial and then offline forever.",
+   "softwareVersion": "1.1.1",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "CNC machining calculator",
+   "operatingSystem": "Android 7.0+, Windows, macOS, iOS, iPadOS",
+   "inLanguage": "en",
+   "url": "https://auddus22-del.github.io/oilson-cnc-toolkit/en/",
+   "image": "https://auddus22-del.github.io/oilson-cnc-toolkit/assets/og-en.png",
+   "featureList": [
+    "Hex coordinates (G12.1 polar, C-axis 6-face)",
+    "D-cut, 2-flat and square coordinates (G12.1 / Y-axis side milling)",
+    "Nose R and taper (G40 compensation, chamfer, R arcs)",
+    "Thread G76 (M, PT, NPT, PF, UN; PT/NPT taper R = ΔZ/32)",
+    "End mill cutting data (standard/conservative, RPM cap)",
+    "Tap calculator (roll/spiral, tap drill, M29·G84·G88·G184)",
+    "Cut-off and grooving (G75 chip-break, 2-stage centre slowdown)",
+    "Peck-drilling G1 macro (#100–#104, G98/G99)",
+    "Turning chip-break macro (Z+, standard/conservative S·F)",
+    "Material cost (round, hex, square bar, specific gravity, price)"
+   ],
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Latpeed (Korea)",
+     "price": "14900",
+     "priceCurrency": "KRW",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.latpeed.com/products/dvqFN",
+     "category": "Digital download"
+    },
+    {
+     "@type": "Offer",
+     "name": "Gumroad (English)",
+     "price": "9.99",
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://oilsoncnc.gumroad.com/l/swiss-cnc-toolkit",
+     "category": "Digital download"
+    },
+    {
+     "@type": "Offer",
+     "name": "BOOTH (Japanese)",
+     "price": "1500",
+     "priceCurrency": "JPY",
+     "availability": "https://schema.org/InStock",
+     "url": "https://oilsoncnc.booth.pm/items/9518212",
+     "category": "Digital download"
+    }
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "오일손 (Oilson)"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Oilson",
+    "url": "https://auddus22-del.github.io/oilson-cnc-toolkit/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://auddus22-del.github.io/oilson-cnc-toolkit/en/#faq",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does it work offline at the machine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. All 10 calculators live inside the file and run with no internet connection. The Android APK has no internet permission at all, and the serial activation is checked offline on the device."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use it without an Android phone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. On a PC (Windows/Mac, Chrome/Edge) and iPhone/iPad (Safari) the serial-locked PC/iPhone HTML runs the same 10 calculators. On an Android phone the APK is the most convenient, app-like option."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does activation work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On the first screen tap [Copy device code] → send the device code (OS-XXXX-XXXX) via the purchase-channel message → enter the serial (ATK-XXXX-XXXX-XXXX) issued for that device → [Activate]. One licence per device; the APK, each browser and each PC get separate device codes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which machines is it for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fanuc-controlled Swiss-type CNC lathes. The hex calculator includes a standard (Hanwha/NexTurn) and a Nomura preset; the tap calculator shows example code for Mitsubishi/Nomura face tapping (G84), Nomura cross tapping (G88, or G88.1 on some models) and Hanwha cross tapping (G184). M-codes and cycle specs differ by machine — check the machine manual and dry-run."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the result directly for cutting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "All G-code, coordinates and cutting conditions are reference values. Always dry-run first (single block, rapid override, Z/tool interference check). Cutting conditions are conservative recommendations for Swiss-type lathes with oil coolant."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does it cost and where do I buy it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Korea: Latpeed ₩14,900. International: Gumroad $9.99 (English) and BOOTH ¥1,500 (Japanese) sell the same v1.1.1. The package is a serial-locked APK + serial-locked PC/iPhone HTML + user manual PDF + activation guide TXT."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-in">
+<a class="brand" href="../"><img src="../assets/favicon.svg" alt="" width="38" height="38"><span>Oilson <small>SWISS-TYPE CNC TOOLKIT</small></span></a>
+<nav class="topnav" aria-label="Main menu"><a href="#tools">10 tools</a><a href="#tables">Tap drill chart</a><a href="#g76">G76 taper R</a><a href="#buy">Buy</a><a href="#faq">FAQ</a></nav>
+<div class="header-tools">
+<nav class="langs" aria-label="Language"><a href="../" hreflang="ko" lang="ko">한국어</a><a href="./" hreflang="en" lang="en" aria-current="page">English</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a></nav>
+<button class="icon-btn" id="themeBtn" type="button" data-to-light="Light" data-to-dark="Dark" aria-pressed="false">Light</button>
+</div>
+</div>
+</header>
+
+<main id="main">
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<span class="hero-badge">v1.1.1 · 10 calculators · Offline · Android APK + PC/iPhone HTML</span>
+<h1>No CAD desk needed — <span class="hl">calculate &amp; edit right at the machine!</span></h1>
+<p class="lead">Oilson <strong>Swiss-Type CNC Toolkit 10-in-1</strong> — from hex coordinates and G76 threads to tapping, peck-drilling, turning chip-break macros and material cost. Change one value and the coordinate table and G-code come out again right away, built in the same order you use them at a Swiss-type CNC lathe (11 years on the shop floor).</p>
+<ul class="checks"><li>Android APK + PC/iPhone HTML — the same 10 calculators</li><li>Activate once with a serial, then use it offline forever</li><li>Your input stays on the device (the APK has no internet permission)</li></ul>
+<div class="cta-row">
+<a class="btn btn-primary" href="https://oilsoncnc.gumroad.com/l/swiss-cnc-toolkit" target="_blank" rel="noopener">Buy on Gumroad — $9.99 →</a>
+<a class="btn btn-ghost" href="#tables">Free tap drill charts ↓</a>
+</div>
+</div>
+<figure class="hero-fig">
+<img src="../assets/oilson-toolkit-v1.1.1.png" width="1000" height="750" alt="Oilson Swiss-Type CNC Toolkit 10-in-1 v1.1.1 cover image — 10 shop-floor calculators" fetchpriority="high">
+<figcaption>Oilson Swiss-Type CNC Toolkit 10-in-1 v1.1.1 (Korean cover image)</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="section alt" id="buy">
+<div class="wrap">
+<span class="eyebrow">Official purchase</span>
+<h2>Buy in your region — the same v1.1.1, 10 calculators on every channel</h2>
+<p class="sub">Prices are shown in each channel&#x27;s local currency. One ZIP after purchase: serial-locked APK · serial-locked PC/iPhone HTML · user manual PDF · activation guide TXT.</p>
+<div class="buy-grid">
+<a class="buy-card featured" href="https://oilsoncnc.gumroad.com/l/swiss-cnc-toolkit" target="_blank" rel="noopener">
+<span class="pick">Best for you</span>
+<span class="flag" aria-hidden="true">🇺🇸</span>
+<span class="region">Global · English</span>
+<span class="platform">Gumroad</span>
+<span class="what">Oilson Swiss-Type CNC Toolkit 10-in-1 v1.1.1 (English)</span>
+<span class="price">$9.99</span>
+<span class="go">Buy on Gumroad →</span>
+</a>
+<a class="buy-card" href="https://www.latpeed.com/products/dvqFN" target="_blank" rel="noopener">
+
+<span class="flag" aria-hidden="true">🇰🇷</span>
+<span class="region">Korea · 한국어</span>
+<span class="platform">Latpeed</span>
+<span class="what">자동복합선반 툴킷 10종 v1.1.1 (Korean)</span>
+<span class="price">14,900원</span>
+<span class="go">Buy on Latpeed →</span>
+</a>
+<a class="buy-card" href="https://oilsoncnc.booth.pm/items/9518212" target="_blank" rel="noopener">
+
+<span class="flag" aria-hidden="true">🇯🇵</span>
+<span class="region">Japan · 日本語</span>
+<span class="platform">BOOTH</span>
+<span class="what">オイルソン 複合自動旋盤ツールキット10種 v1.1.1 (Japanese)</span>
+<span class="price">¥1,500</span>
+<span class="go">Buy on BOOTH →</span>
+</a>
+</div>
+<p class="buy-note">Activation: send the device code (OS-XXXX-XXXX) shown on the first screen via the purchase-channel message, and you receive a serial for that device (ATK-XXXX-XXXX-XXXX). One licence per device; the APK, each browser and each PC get their own device code. After activation it runs offline with no expiry.</p>
+</div>
+</section>
+
+<section class="section" id="tools">
+<div class="wrap">
+<span class="eyebrow">10 calculators</span>
+<h2>The 10 calculators at a glance</h2>
+<p class="sub">Ten places where you get stuck on the shop floor, gathered into one offline toolkit. Every calculator shows a standard and a conservative recommendation together.</p>
+<div class="tools-grid">
+<article class="tool">
+<div class="num">01</div>
+<h3>Hex coordinates</h3>
+<p>Hex coordinate table for external and internal (wrench-flat) hex plus G12.1 polar interpolation and C-axis 6-face G-code. Mouse-ear corner interference check, chamfer, 1–3 passes, Nomura preset.</p>
+<div class="tags"><span class="tag">G12.1</span><span class="tag">C-axis 6 faces</span><span class="tag">1–3 passes</span></div>
+</article>
+<article class="tool">
+<div class="num">02</div>
+<h3>D-cut · 2-flat · square</h3>
+<p>D-cut (1 face), 2-flat and square (4 faces) external/internal coordinates. G12.1 face milling or Y-axis side milling (C-index), recommended S·F by material.</p>
+<div class="tags"><span class="tag">D-cut</span><span class="tag">2-flat</span><span class="tag">square</span></div>
+</article>
+<article class="tool">
+<div class="num">03</div>
+<h3>Nose R · taper</h3>
+<p>Insert nose-R compensation (turning, back turning, boring), taper, chamfer (C) and R arcs as absolute X/Z and incremental X/W G-code.</p>
+<div class="tags"><span class="tag">G40</span><span class="tag">nose R</span><span class="tag">taper</span></div>
+</article>
+<article class="tool">
+<div class="num">04</div>
+<h3>Threads (G76)</h3>
+<p>M, PT, NPT, PF and UN external/internal threads with two-line G76. First cut Q, minimum cut, finishing allowance, shiage Q=P option, automatic PT/NPT taper R = ΔZ/32.</p>
+<div class="tags"><span class="tag">G76</span><span class="tag">PT/NPT taper</span><span class="tag">shiage Q=P</span></div>
+</article>
+<article class="tool">
+<div class="num">05</div>
+<h3>End mill cutting data</h3>
+<p>12 workpiece materials, diameter, flutes, full slot; standard and conservative recommendations (Vc·fz·RPM·feed), max RPM cap, one-line G-code.</p>
+<div class="tags"><span class="tag">Vc</span><span class="tag">fz</span><span class="tag">RPM cap</span></div>
+</article>
+<article class="tool">
+<div class="num">06</div>
+<h3>Tap calculator</h3>
+<p>M, number (#), UN, PT, NPT, PF or custom; roll tap or spiral tap; 11 materials; tap drill, RPM and feed (G99/G98); M29·G84·G80, Nomura G88/G88.1, Hanwha G184.</p>
+<div class="tags"><span class="tag">roll tap</span><span class="tag">spiral tap</span><span class="tag">tap drill</span></div>
+</article>
+<article class="tool">
+<div class="num">07</div>
+<h3>Cut-off · grooving</h3>
+<p>Cut-off and OD groove Vc and feed recommendations, G50 RPM cap, G75 chip-break (peck) cut-off with two-stage slowdown at the centre. Insert widths 1.5–4.0.</p>
+<div class="tags"><span class="tag">G75</span><span class="tag">cut-off</span><span class="tag">2-stage slowdown</span></div>
+</article>
+<article class="tool">
+<div class="num">08</div>
+<h3>Peck-drilling macro</h3>
+<p>G1 macro for small-diameter cross-drilling (X) or face drilling (Z). Five values #100–#104, G98/G99, estimated time and step preview.</p>
+<div class="tags"><span class="tag">G1 macro</span><span class="tag">cross X</span><span class="tag">face Z</span></div>
+</article>
+<article class="tool">
+<div class="num">09</div>
+<h3>Turning chip-break macro</h3>
+<p>Z+ infeed macro: cut to target → retract → wait at target. Standard/conservative S·F from 10 materials, OD and depth of cut per side.</p>
+<div class="tags"><span class="tag">Z+ infeed</span><span class="tag">chip break</span><span class="tag">IF target limit</span></div>
+</article>
+<article class="tool">
+<div class="num">10</div>
+<h3>Material cost</h3>
+<p>Round, hex and square bar; specific gravity and unit price for 11 materials. Pieces per bar, real material cost per piece, bars needed, total cost.</p>
+<div class="tags"><span class="tag">round bar</span><span class="tag">hex bar</span><span class="tag">quote cost</span></div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="section alt" id="tables">
+<div class="wrap">
+<span class="eyebrow">Free reference</span>
+<h2>Free tap drill charts — Number · PT (Rc) · NPT · PF (G)</h2>
+<p class="sub">The three tap drill charts we look up most on the shop floor, free. Type &#x27;1/4&#x27;, &#x27;#6&#x27; or &#x27;NPT&#x27; in the filter box to search all three tables at once.</p>
+<div class="filter-bar">
+<label for="tapFilter">Search size</label>
+<input type="search" id="tapFilter" name="tapFilter" autocomplete="off" spellcheck="false" placeholder="e.g. 1/4, #6-32, NPT 1/2, PF 3/8" aria-label="Search size">
+<span class="filter-count" id="filterCount" data-msg="Showing {n} of {total} sizes"></span>
+</div>
+<p class="filter-empty" id="filterEmpty" hidden>No match. Try another size such as 1/4, #8 or PT 1/8.</p>
+<div class="table-card ">
+<h3>1. Number screw tap drill chart (#0-80 to #12-28 · UNC/UNF)</h3>
+<p class="cap">Inch number (machine screw) threads — cutting tap: standard drill at 65–75% thread; roll tap: reference value</p>
+<div class="table-wrap">
+<table class="tap-table">
+<thead><tr><th>Size</th><th>Major dia. d (mm)</th><th>TPI</th><th>Pitch P (mm)</th><th>Cutting tap drill Ø (standard drill)</th><th>Roll tap drill, ref. (mm)</th></tr></thead>
+<tbody>
+<tr data-key="#0-80 UNF #0-80 1.524 80 0.318 1.19 3/64″ 1.38"><td class="size">#0-80 UNF</td><td class="n">1.524</td><td class="n">80</td><td class="n">0.318</td><td class="hole">1.19 <span class="drill">(3/64″)</span></td><td class="n">1.38</td></tr>
+<tr data-key="#1-64 UNC #1-64 1.854 64 0.397 1.51 #53 1.68"><td class="size">#1-64 UNC</td><td class="n">1.854</td><td class="n">64</td><td class="n">0.397</td><td class="hole">1.51 <span class="drill">(#53)</span></td><td class="n">1.68</td></tr>
+<tr data-key="#1-72 UNF #1-72 1.854 72 0.353 1.51 #53 1.70"><td class="size">#1-72 UNF</td><td class="n">1.854</td><td class="n">72</td><td class="n">0.353</td><td class="hole">1.51 <span class="drill">(#53)</span></td><td class="n">1.70</td></tr>
+<tr data-key="#2-56 UNC #2-56 2.184 56 0.454 1.78 #50 1.98"><td class="size">#2-56 UNC</td><td class="n">2.184</td><td class="n">56</td><td class="n">0.454</td><td class="hole">1.78 <span class="drill">(#50)</span></td><td class="n">1.98</td></tr>
+<tr data-key="#2-64 UNF #2-64 2.184 64 0.397 1.78 #50 2.01"><td class="size">#2-64 UNF</td><td class="n">2.184</td><td class="n">64</td><td class="n">0.397</td><td class="hole">1.78 <span class="drill">(#50)</span></td><td class="n">2.01</td></tr>
+<tr data-key="#3-48 UNC #3-48 2.515 48 0.529 1.99 #47 2.28"><td class="size">#3-48 UNC</td><td class="n">2.515</td><td class="n">48</td><td class="n">0.529</td><td class="hole">1.99 <span class="drill">(#47)</span></td><td class="n">2.28</td></tr>
+<tr data-key="#3-56 UNF #3-56 2.515 56 0.454 2.08 #45 2.31"><td class="size">#3-56 UNF</td><td class="n">2.515</td><td class="n">56</td><td class="n">0.454</td><td class="hole">2.08 <span class="drill">(#45)</span></td><td class="n">2.31</td></tr>
+<tr data-key="#4-40 UNC #4-40 2.845 40 0.635 2.26 #43 2.56"><td class="size">#4-40 UNC</td><td class="n">2.845</td><td class="n">40</td><td class="n">0.635</td><td class="hole">2.26 <span class="drill">(#43)</span></td><td class="n">2.56</td></tr>
+<tr data-key="#4-48 UNF #4-48 2.845 48 0.529 2.37 #42 2.61"><td class="size">#4-48 UNF</td><td class="n">2.845</td><td class="n">48</td><td class="n">0.529</td><td class="hole">2.37 <span class="drill">(#42)</span></td><td class="n">2.61</td></tr>
+<tr data-key="#5-40 UNC #5-40 3.175 40 0.635 2.58 #38 2.89"><td class="size">#5-40 UNC</td><td class="n">3.175</td><td class="n">40</td><td class="n">0.635</td><td class="hole">2.58 <span class="drill">(#38)</span></td><td class="n">2.89</td></tr>
+<tr data-key="#5-44 UNF #5-44 3.175 44 0.577 2.64 #37 2.92"><td class="size">#5-44 UNF</td><td class="n">3.175</td><td class="n">44</td><td class="n">0.577</td><td class="hole">2.64 <span class="drill">(#37)</span></td><td class="n">2.92</td></tr>
+<tr data-key="#6-32 UNC #6-32 3.505 32 0.794 2.71 #36 3.15"><td class="size">#6-32 UNC</td><td class="n">3.505</td><td class="n">32</td><td class="n">0.794</td><td class="hole">2.71 <span class="drill">(#36)</span></td><td class="n">3.15</td></tr>
+<tr data-key="#6-40 UNF #6-40 3.505 40 0.635 2.87 #33 3.22"><td class="size">#6-40 UNF</td><td class="n">3.505</td><td class="n">40</td><td class="n">0.635</td><td class="hole">2.87 <span class="drill">(#33)</span></td><td class="n">3.22</td></tr>
+<tr data-key="#8-32 UNC #8-32 4.166 32 0.794 3.45 #29 3.81"><td class="size">#8-32 UNC</td><td class="n">4.166</td><td class="n">32</td><td class="n">0.794</td><td class="hole">3.45 <span class="drill">(#29)</span></td><td class="n">3.81</td></tr>
+<tr data-key="#8-36 UNF #8-36 4.166 36 0.706 3.45 #29 3.85"><td class="size">#8-36 UNF</td><td class="n">4.166</td><td class="n">36</td><td class="n">0.706</td><td class="hole">3.45 <span class="drill">(#29)</span></td><td class="n">3.85</td></tr>
+<tr data-key="#10-24 UNC #10-24 4.826 24 1.058 3.80 #25 4.35"><td class="size">#10-24 UNC</td><td class="n">4.826</td><td class="n">24</td><td class="n">1.058</td><td class="hole">3.80 <span class="drill">(#25)</span></td><td class="n">4.35</td></tr>
+<tr data-key="#10-32 UNF #10-32 4.826 32 0.794 4.04 #21 4.47"><td class="size">#10-32 UNF</td><td class="n">4.826</td><td class="n">32</td><td class="n">0.794</td><td class="hole">4.04 <span class="drill">(#21)</span></td><td class="n">4.47</td></tr>
+<tr data-key="#12-24 UNC #12-24 5.486 24 1.058 4.50 #16 5.01"><td class="size">#12-24 UNC</td><td class="n">5.486</td><td class="n">24</td><td class="n">1.058</td><td class="hole">4.50 <span class="drill">(#16)</span></td><td class="n">5.01</td></tr>
+<tr data-key="#12-28 UNF #12-28 5.486 28 0.907 4.62 #14 5.08"><td class="size">#12-28 UNF</td><td class="n">5.486</td><td class="n">28</td><td class="n">0.907</td><td class="hole">4.62 <span class="drill">(#14)</span></td><td class="n">5.08</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">Cutting tap drills are the standard drills converted to mm (e.g. #6-32 → #36 = 2.71 mm). Roll tap drills are the D − 0.45P approximation; the formed thread height changes with material and hardness, so check the first part with a thread gauge. The toolkit tap calculator shows the same drills rounded to 2 decimals (e.g. #5-40 → 2.60, #10-32 → 4.05).</p>
+</div>
+<h3>2. PT (Rc) · NPT · PF (G) tap drill chart (1/16″ to 1″)</h3>
+<div class="table-card ">
+<h3>PT (Rc)</h3>
+<p class="cap">PT (Rc) — JIS B 0203 / ISO 7-1, 55°, taper 1:16 · straight-hole tap drill (no reamer)</p>
+<div class="table-wrap">
+<table class="tap-table">
+<thead><tr><th>Size</th><th>TPI</th><th>Pitch P (mm)</th><th>Major dia. d (mm)</th><th>Tap drill Ø (mm)</th><th>Maker chart range (mm)</th></tr></thead>
+<tbody>
+<tr data-key="PT 1/16-28 Rc 1/16-28 R 1/16-28 28 0.907 7.723 6.2 6.1–6.2"><td class="size">PT 1/16-28</td><td class="n">28</td><td class="n">0.907</td><td class="n">7.723</td><td class="hole">6.2</td><td class="n">6.1–6.2</td></tr>
+<tr data-key="PT 1/8-28 Rc 1/8-28 R 1/8-28 28 0.907 9.728 8.4 8.1–8.2"><td class="size">PT 1/8-28</td><td class="n">28</td><td class="n">0.907</td><td class="n">9.728</td><td class="hole">8.4</td><td class="n">8.1–8.2</td></tr>
+<tr data-key="PT 1/4-19 Rc 1/4-19 R 1/4-19 19 1.337 13.157 11.2 10.7–10.9"><td class="size">PT 1/4-19</td><td class="n">19</td><td class="n">1.337</td><td class="n">13.157</td><td class="hole">11.2</td><td class="n">10.7–10.9</td></tr>
+<tr data-key="PT 3/8-19 Rc 3/8-19 R 3/8-19 19 1.337 16.662 14.7 14.2–14.4"><td class="size">PT 3/8-19</td><td class="n">19</td><td class="n">1.337</td><td class="n">16.662</td><td class="hole">14.7</td><td class="n">14.2–14.4</td></tr>
+<tr data-key="PT 1/2-14 Rc 1/2-14 R 1/2-14 14 1.814 20.955 18.2 17.6–17.9"><td class="size">PT 1/2-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">20.955</td><td class="hole">18.2</td><td class="n">17.6–17.9</td></tr>
+<tr data-key="PT 3/4-14 Rc 3/4-14 R 3/4-14 14 1.814 26.441 23.6 23.0–23.3"><td class="size">PT 3/4-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">26.441</td><td class="hole">23.6</td><td class="n">23.0–23.3</td></tr>
+<tr data-key="PT 1-11 Rc 1-11 R 1-11 11 2.309 33.249 29.7 29.0–29.3"><td class="size">PT 1-11</td><td class="n">11</td><td class="n">2.309</td><td class="n">33.249</td><td class="hole">29.7</td><td class="n">29.0–29.3</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">&#x27;Tap drill&#x27; is the default in the toolkit tap calculator v1.1.1 (straight hole, no reamer); &#x27;Maker chart range&#x27; is the YAMAWA catalogue value with/without a taper reamer. Charts differ by 0.1–0.4 mm — either is fine, and check the first part with a thread gauge.</p>
+</div>
+<div class="table-card ">
+<h3>NPT</h3>
+<p class="cap">NPT — ASME B1.20.1, 60°, taper 1:16 · straight-hole tap drill (no reamer)</p>
+<div class="table-wrap">
+<table class="tap-table">
+<thead><tr><th>Size</th><th>TPI</th><th>Pitch P (mm)</th><th>Major dia. d (mm)</th><th>Tap drill Ø (mm)</th><th>US chart reference (no reamer)</th></tr></thead>
+<tbody>
+<tr data-key="NPT 1/16-27  27 0.941 7.938 6.2 C 6.15 / D 6.25"><td class="size">NPT 1/16-27</td><td class="n">27</td><td class="n">0.941</td><td class="n">7.938</td><td class="hole">6.2</td><td class="n">C 6.15 / D 6.25</td></tr>
+<tr data-key="NPT 1/8-27  27 0.941 10.287 8.5 Q 8.43"><td class="size">NPT 1/8-27</td><td class="n">27</td><td class="n">0.941</td><td class="n">10.287</td><td class="hole">8.5</td><td class="n">Q 8.43</td></tr>
+<tr data-key="NPT 1/4-18  18 1.411 13.716 11.1 7/16″ 11.11"><td class="size">NPT 1/4-18</td><td class="n">18</td><td class="n">1.411</td><td class="n">13.716</td><td class="hole">11.1</td><td class="n">7/16″ 11.11</td></tr>
+<tr data-key="NPT 3/8-18  18 1.411 17.145 14.5 9/16″ 14.29"><td class="size">NPT 3/8-18</td><td class="n">18</td><td class="n">1.411</td><td class="n">17.145</td><td class="hole">14.5</td><td class="n">9/16″ 14.29</td></tr>
+<tr data-key="NPT 1/2-14  14 1.814 21.336 17.9 45/64″ 17.86"><td class="size">NPT 1/2-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">21.336</td><td class="hole">17.9</td><td class="n">45/64″ 17.86</td></tr>
+<tr data-key="NPT 3/4-14  14 1.814 26.670 23.4 29/32″ 23.02"><td class="size">NPT 3/4-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">26.670</td><td class="hole">23.4</td><td class="n">29/32″ 23.02</td></tr>
+<tr data-key="NPT 1-11.5  11.5 2.209 33.401 29.4 1-9/64″ 28.97"><td class="size">NPT 1-11.5</td><td class="n">11.5</td><td class="n">2.209</td><td class="n">33.401</td><td class="hole">29.4</td><td class="n">1-9/64″ 28.97</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">On US charts, 1/16 NPT is a Letter C (6.15 mm) or D (6.25 mm) drill and 1/8 NPT is Q (8.43 mm). With a taper reamer first, you drill smaller (A 5.94, 21/64″ 8.33, and so on). NPT and PT (Rc) are not interchangeable — 60° vs 55° thread form.</p>
+</div>
+<div class="table-card ">
+<h3>PF (G)</h3>
+<p class="cap">PF (G) — JIS B 0202 / ISO 228-1, 55°, parallel thread · straight-hole tap drill</p>
+<div class="table-wrap">
+<table class="tap-table">
+<thead><tr><th>Size</th><th>TPI</th><th>Pitch P (mm)</th><th>Major dia. d (mm)</th><th>Tap drill Ø (mm)</th><th>Minor dia. D1 range (mm)</th></tr></thead>
+<tbody>
+<tr data-key="PF 1/16-28 G 1/16-28 28 0.907 7.723 6.8 6.561–6.843"><td class="size">PF 1/16-28</td><td class="n">28</td><td class="n">0.907</td><td class="n">7.723</td><td class="hole">6.8</td><td class="n">6.561–6.843</td></tr>
+<tr data-key="PF 1/8-28 G 1/8-28 28 0.907 9.728 8.8 8.566–8.848"><td class="size">PF 1/8-28</td><td class="n">28</td><td class="n">0.907</td><td class="n">9.728</td><td class="hole">8.8</td><td class="n">8.566–8.848</td></tr>
+<tr data-key="PF 1/4-19 G 1/4-19 19 1.337 13.157 11.8 11.445–11.890"><td class="size">PF 1/4-19</td><td class="n">19</td><td class="n">1.337</td><td class="n">13.157</td><td class="hole">11.8</td><td class="n">11.445–11.890</td></tr>
+<tr data-key="PF 3/8-19 G 3/8-19 19 1.337 16.662 15.2 14.950–15.395"><td class="size">PF 3/8-19</td><td class="n">19</td><td class="n">1.337</td><td class="n">16.662</td><td class="hole">15.2</td><td class="n">14.950–15.395</td></tr>
+<tr data-key="PF 1/2-14 G 1/2-14 14 1.814 20.955 19.0 18.631–19.172"><td class="size">PF 1/2-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">20.955</td><td class="hole">19.0</td><td class="n">18.631–19.172</td></tr>
+<tr data-key="PF 3/4-14 G 3/4-14 14 1.814 26.441 24.5 24.117–24.658"><td class="size">PF 3/4-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">26.441</td><td class="hole">24.5</td><td class="n">24.117–24.658</td></tr>
+<tr data-key="PF 1-11 G 1-11 11 2.309 33.249 30.8 30.291–30.931"><td class="size">PF 1-11</td><td class="n">11</td><td class="n">2.309</td><td class="n">33.249</td><td class="hole">30.8</td><td class="n">30.291–30.931</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">PF (G) is a parallel thread: pick a standard drill inside the ISO 228-1 minor-diameter (D1) range. The tap drill in the table is that standard drill (e.g. G1/4 → 11.8 mm).</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="g76">
+<div class="wrap">
+<span class="eyebrow">G76 taper</span>
+<h2>PT · NPT G76 taper — how R = ΔZ ÷ 32 is calculated</h2>
+<p>PT (Rc) and NPT have a taper of <strong>1:16 on diameter</strong>. On radius that is half, so the radius change over an axial length ΔZ is ΔZ ÷ 32. Fanuc's two-line G76 <code>R</code> is the <strong>difference in radius</strong> between the start and the end of the thread — give the travel distance and R follows automatically.</p>
+<div class="formula">R = ΔZ ÷ 32 <span class="small-note">(ΔZ = |end Z − start Z|)</span></div>
+<ol class="steps">
+<li>Set the <strong>start Z</strong> (including lead-in) and <strong>end Z</strong> → <code>ΔZ = |end Z − start Z|</code></li><li><code>R = ΔZ ÷ 32</code> — round to 3 decimals</li><li>Sign of R — with internal X+ and Z+ cutting the example gives <code>+R</code>; external threads use <code>−R</code>. It can reverse with the entry direction and Z-axis convention, so verify by dry run.</li><li>Thread height <code>P = 0.64 × pitch</code> (55°: PT, PF) or <code>0.65 × pitch</code> (60°: NPT, M) — enter it in micrometres as P in the second G76 block.</li>
+</ol>
+<div class="example">
+<h3>Example — PT 1/2-14 internal thread, Z+ cutting</h3>
+<div class="given"><div><b>Major dia. D</b> 20.955 mm</div><div><b>Pitch P</b> 1.814 mm (14 TPI)</div><div><b>Internal target X</b> 18.631 mm (minor dia. D1 at pipe end, JIS B 0203)</div><div><b>Tap drill</b> Ø18.2 mm</div><div><b>Start Z → end Z</b> −2.0 → 12.0 (includes 2 mm lead-in)</div><div><b>ΔZ (thread length)</b> 14.0 mm</div><div><b>R = ΔZ ÷ 32</b> 14.0 ÷ 32 = 0.438 mm</div><div><b>Thread height P</b> 0.64 × 1.814 = 1.161 → P1161</div></div>
+<pre class="code">G76 P020055 Q50 R0.020 ;
+G76 X18.631 Z12.000 R0.438 P1161 Q150 F1.814 ;</pre>
+<p class="small-note">P020055 = 02 spring passes · 00 chamfer · 55° thread angle. Q50 is the minimum depth of cut and Q150 in the second line is the first cut (µm). Put the same numbers into the toolkit G76 calculator and these two lines come out. The example is internal X+, so R is +0.438.</p>
+</div>
+<h3>Quick table — ΔZ travel vs R (1:16 taper)</h3>
+<div class="table-wrap" style="max-width:520px">
+<table class="tap-table" style="min-width:320px">
+<thead><tr><th>Travel ΔZ (mm)</th><th>R (mm)</th></tr></thead>
+<tbody>
+<tr><td class="n">5</td><td class="hole">0.156</td></tr>
+<tr><td class="n">8</td><td class="hole">0.250</td></tr>
+<tr><td class="n">10</td><td class="hole">0.313</td></tr>
+<tr><td class="n">12</td><td class="hole">0.375</td></tr>
+<tr><td class="n">12.7</td><td class="hole">0.397</td></tr>
+<tr><td class="n">14</td><td class="hole">0.438</td></tr>
+<tr><td class="n">15</td><td class="hole">0.469</td></tr>
+<tr><td class="n">16</td><td class="hole">0.500</td></tr>
+<tr><td class="n">20</td><td class="hole">0.625</td></tr>
+<tr><td class="n">25</td><td class="hole">0.781</td></tr>
+<tr><td class="n">30</td><td class="hole">0.938</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">R in the table is ΔZ ÷ 32 rounded to 3 decimals. Example: NPT 1/4-18 cut over 12 mm → R = 0.375 mm.</p>
+<div class="caution"><p style="margin:0">⚠ The example is a reference for Fanuc Swiss-type lathes. Always dry-run (single block, rapid override, Z/tool interference check) to verify the sign of R and the coordinates before cutting.</p></div>
+</div>
+</section>
+
+<section class="section alt" id="why">
+<div class="wrap">
+<span class="eyebrow">Why Oilson</span>
+<h2>What makes this toolkit different</h2>
+<div class="why-grid">
+<div class="why"><b>Built for Swiss-type lathes</b><span>Milling RPM cap, conservative Vc for oil coolant, live tools T4600–T4800, MAIN/SUB Z direction, Nomura M-codes (M24/M83 and so on).</span></div>
+<div class="why"><b>Standard and conservative side by side</b><span>Both recommendations are shown together and apply to the macro or G-code with one button.</span></div>
+<div class="why"><b>Mistake warnings</b><span>Warns when the tool is wider than the flat, when retract ≥ cut depth, when G99/G98 units disagree, and never overruns the target (IF [ #104 GT #101 ] THEN #104 = #101).</span></div>
+<div class="why"><b>Auto-save · fully offline</b><span>Your last inputs stay after closing. After activation there is no account, login or subscription; the APK has no internet permission at all.</span></div>
+</div>
+<div class="caution">
+<h3>⚠ Please read (shop-floor notes)</h3>
+<p>All G-code, coordinates and cutting conditions are reference values for Fanuc Swiss-type CNC lathes. Always dry-run first (single block, rapid override, Z/tool interference check).</p><p>Nomura cross tapping may be G88 or G88.1 depending on the model, and on Hanwha cross tapping the D value of G184 is the bottom dwell in seconds. Tap cycle R (absolute/incremental), M29/G84, C-axis clamp and live-tool M-codes differ by machine — follow the machine manual.</p><p>Cutting conditions are conservative recommendations for Swiss-type lathes with oil coolant and change with material, tool and rigidity. Material prices and specific gravities are reference values — enter your own purchase price before quoting.</p><p>The free tap drill charts on this page are reference values checked against JIS/ISO/ASME dimensions and tap maker catalogues. Check the first part with a thread gauge.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="faq">
+<div class="wrap">
+<span class="eyebrow">FAQ</span>
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<details open>
+<summary>Does it work offline at the machine?</summary>
+<p class="a">Yes. All 10 calculators live inside the file and run with no internet connection. The Android APK has no internet permission at all, and the serial activation is checked offline on the device.</p>
+</details>
+<details>
+<summary>Can I use it without an Android phone?</summary>
+<p class="a">Yes. On a PC (Windows/Mac, Chrome/Edge) and iPhone/iPad (Safari) the serial-locked PC/iPhone HTML runs the same 10 calculators. On an Android phone the APK is the most convenient, app-like option.</p>
+</details>
+<details>
+<summary>How does activation work?</summary>
+<p class="a">On the first screen tap [Copy device code] → send the device code (OS-XXXX-XXXX) via the purchase-channel message → enter the serial (ATK-XXXX-XXXX-XXXX) issued for that device → [Activate]. One licence per device; the APK, each browser and each PC get separate device codes.</p>
+</details>
+<details>
+<summary>Which machines is it for?</summary>
+<p class="a">Fanuc-controlled Swiss-type CNC lathes. The hex calculator includes a standard (Hanwha/NexTurn) and a Nomura preset; the tap calculator shows example code for Mitsubishi/Nomura face tapping (G84), Nomura cross tapping (G88, or G88.1 on some models) and Hanwha cross tapping (G184). M-codes and cycle specs differ by machine — check the machine manual and dry-run.</p>
+</details>
+<details>
+<summary>Can I use the result directly for cutting?</summary>
+<p class="a">All G-code, coordinates and cutting conditions are reference values. Always dry-run first (single block, rapid override, Z/tool interference check). Cutting conditions are conservative recommendations for Swiss-type lathes with oil coolant.</p>
+</details>
+<details>
+<summary>What does it cost and where do I buy it?</summary>
+<p class="a">Korea: Latpeed ₩14,900. International: Gumroad $9.99 (English) and BOOTH ¥1,500 (Japanese) sell the same v1.1.1. The package is a serial-locked APK + serial-locked PC/iPhone HTML + user manual PDF + activation guide TXT.</p>
+</details>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-links">
+<a href="../" hreflang="ko" lang="ko">한국어</a>
+<a href="./" hreflang="en" lang="en">English</a>
+<a href="../ja/" hreflang="ja" lang="ja">日本語</a>
+<a href="../sitemap.xml">sitemap.xml</a>
+<a href="https://www.latpeed.com/products/dvqFN" target="_blank" rel="noopener">Latpeed</a>
+<a href="https://oilsoncnc.gumroad.com/l/swiss-cnc-toolkit" target="_blank" rel="noopener">Gumroad</a>
+<a href="https://oilsoncnc.booth.pm/items/9518212" target="_blank" rel="noopener">BOOTH</a>
+</div>
+<p>© 2026 Oilson · Swiss-Type CNC Toolkit 10-in-1 v1.1.1. The free tap drill charts on this page are reference values checked against JIS/ISO/ASME dimensions and tap maker (YAMAWA, OSG) catalogues.</p>
+<p>All G-code, coordinates and cutting conditions are references for Fanuc Swiss-type CNC lathes; dry-run and check the machine manual before cutting. You are responsible for the parts you cut.</p>
+<a class="to-top" href="#top">↑ Back to top</a>
+</div>
+</footer>
+</body>
+</html>

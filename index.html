@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자동복합선반 툴킷 10종 v1.1.1 (오일손) — 현장용 오프라인 G코드 계산기 · 넘버탭·PT·NPT·PF 기초홀 표 · G76 테이퍼 R</title>
+<meta name="description" content="캐드(CAD) 앞에 앉지 않고 기계 앞에서 바로바로 수정! 오일손 자동복합선반 툴킷 10종 v1.1.1 공식 소개. 무료 넘버탭(#0-80~#12-28)·PT(Rc)·NPT·PF(G) 기초홀 표와 PT·NPT G76 테이퍼 R=ΔZ/32 계산 원리. 한국 래피드 14,900원·Gumroad $9.99·BOOTH ¥1,500.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="오일손 (Oilson)">
+<link rel="canonical" href="https://auddus22-del.github.io/oilson-cnc-toolkit/">
+<link rel="alternate" hreflang="ko" href="https://auddus22-del.github.io/oilson-cnc-toolkit/">
+<link rel="alternate" hreflang="en" href="https://auddus22-del.github.io/oilson-cnc-toolkit/en/">
+<link rel="alternate" hreflang="ja" href="https://auddus22-del.github.io/oilson-cnc-toolkit/ja/">
+<link rel="alternate" hreflang="x-default" href="https://auddus22-del.github.io/oilson-cnc-toolkit/">
+<link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+<link rel="stylesheet" href="./assets/style.css">
+<script>(function(){try{var t=localStorage.getItem('oilson-theme');if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oilson Swiss-Type CNC Toolkit">
+<meta property="og:title" content="자동복합선반 툴킷 10종 v1.1.1 (오일손) — 공식 페이지">
+<meta property="og:description" content="캐드(CAD) 앞에 앉지 않고 기계 앞에서 바로바로 수정! 오일손 자동복합선반 툴킷 10종 v1.1.1 공식 소개. 무료 넘버탭(#0-80~#12-28)·PT(Rc)·NPT·PF(G) 기초홀 표와 PT·NPT G76 테이퍼 R=ΔZ/32 계산 원리. 한국 래피드 14,900원·Gumroad $9.99·BOOTH ¥1,500.">
+<meta property="og:url" content="https://auddus22-del.github.io/oilson-cnc-toolkit/">
+<meta property="og:image" content="https://auddus22-del.github.io/oilson-cnc-toolkit/assets/oilson-toolkit-v1.1.1.png">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="750">
+<meta property="og:image:alt" content="자동복합선반 툴킷 10종 v1.1.1 대표 이미지">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="자동복합선반 툴킷 10종 v1.1.1 (오일손) — 공식 페이지">
+<meta name="twitter:description" content="캐드(CAD) 앞에 앉지 않고 기계 앞에서 바로바로 수정! 오일손 자동복합선반 툴킷 10종 v1.1.1 공식 소개. 무료 넘버탭(#0-80~#12-28)·PT(Rc)·NPT·PF(G) 기초홀 표와 PT·NPT G76 테이퍼 R=ΔZ/32 계산 원리. 한국 래피드 14,900원·Gumroad $9.99·BOOTH ¥1,500.">
+<meta name="twitter:image" content="https://auddus22-del.github.io/oilson-cnc-toolkit/assets/oilson-toolkit-v1.1.1.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://auddus22-del.github.io/oilson-cnc-toolkit/#app",
+   "name": "자동복합선반 툴킷 10종 v1.1.1 (오일손)",
+   "alternateName": "Oilson Swiss-Type CNC Toolkit 10-in-1",
+   "description": "복합자동선반 현장용 오프라인 가공 계산기 10종 — 육각 좌표, D컷·이면·사각, 노즈 R·테이퍼, G76 나사, 엔드밀 절삭조건, 탭(전조·스파이럴), 절단·홈 조건, 들락날락 드릴, 터닝 칩브레이크, 소재·재료비. 안드로이드 APK + PC·아이폰용 HTML, 시리얼 정품 인증 후 평생 오프라인.",
+   "softwareVersion": "1.1.1",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "CNC machining calculator",
+   "operatingSystem": "Android 7.0+, Windows, macOS, iOS, iPadOS",
+   "inLanguage": "ko",
+   "url": "https://auddus22-del.github.io/oilson-cnc-toolkit/",
+   "image": "https://auddus22-del.github.io/oilson-cnc-toolkit/assets/oilson-toolkit-v1.1.1.png",
+   "featureList": [
+    "육각 좌표 (G12.1·C축 6면 분할)",
+    "D컷·이면·사각 좌표 (G12.1 / Y축 측면 밀링)",
+    "노즈 R·테이퍼 (G40 보정·모따기·R 원호)",
+    "나사 G76 (M·PT·NPT·PF·UN, PT/NPT 테이퍼 R=ΔZ/32)",
+    "엔드밀 절삭조건 (표준/보수적 추천·RPM 상한)",
+    "탭 계산기 (전조·스파이럴, 기초홀·M29·G84·G88·G184)",
+    "절단·홈 조건 (G75 칩브레이크·중심부 2단 감속)",
+    "들락날락 드릴 G1 매크로 (#100~#104, G98/G99)",
+    "터닝 칩브레이크 매크로 (Z+, 표준/보수적 S·F)",
+    "소재·재료비 (환봉·육각봉·사각봉·비중·단가)"
+   ],
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "래피드 (한국)",
+     "price": "14900",
+     "priceCurrency": "KRW",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.latpeed.com/products/dvqFN",
+     "category": "Digital download"
+    },
+    {
+     "@type": "Offer",
+     "name": "Gumroad (English)",
+     "price": "9.99",
+     "priceCurrency": "USD",
+     "availability": "https://schema.org/InStock",
+     "url": "https://oilsoncnc.gumroad.com/l/swiss-cnc-toolkit",
+     "category": "Digital download"
+    },
+    {
+     "@type": "Offer",
+     "name": "BOOTH (日本語)",
+     "price": "1500",
+     "priceCurrency": "JPY",
+     "availability": "https://schema.org/InStock",
+     "url": "https://oilsoncnc.booth.pm/items/9518212",
+     "category": "Digital download"
+    }
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "오일손 (Oilson)"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Oilson",
+    "url": "https://auddus22-del.github.io/oilson-cnc-toolkit/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://auddus22-del.github.io/oilson-cnc-toolkit/#faq",
+   "inLanguage": "ko",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "인터넷이 없는 현장에서도 쓸 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네. 10종 계산기가 모두 파일 안에 들어 있어 인터넷 연결 없이 동작합니다. 안드로이드 APK는 인터넷 권한 자체가 없고, 시리얼 정품 인증도 기기 안에서 오프라인으로 확인됩니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "안드로이드 폰이 없어도 쓸 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네. PC(Windows·Mac, Chrome/Edge)와 아이폰·아이패드(Safari)에서는 PC·아이폰용 잠금 HTML로 같은 10종을 씁니다. 안드로이드 폰에서는 APK로 앱처럼 쓰는 것이 가장 편합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "정품 인증은 어떻게 하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "첫 화면에서 [기기 코드 복사] → 구매한 채널 메시지로 기기 코드(OS-XXXX-XXXX) 전송 → 판매자가 발급한 시리얼(ATK-XXXX-XXXX-XXXX) 입력 → [정품 인증하기] 순서입니다. 1인 1기기 기준이며, APK와 HTML, 브라우저마다 기기 코드가 따로 발급됩니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "어떤 장비에서 쓰나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fanuc 제어 복합자동선반 기준입니다. 육각 계산기에는 일반(한화·넥스턴)과 노무라 프리셋이 있고, 탭 계산기는 미쓰비시·노무라 정면(G84), 노무라 크로스(G88·기종별 G88.1), 한화 크로스(G184) 예시 코드를 보여 줍니다. M코드와 사이클 사양은 기종마다 다르므로 장비 매뉴얼과 드라이런으로 확인하세요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "계산 결과를 그대로 가공에 써도 되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "모든 G코드·좌표·절삭조건은 참고용입니다. 실가공 전 반드시 드라이런(싱글블록·급이송 오버라이드·Z/공구 간섭 확인)을 하세요. 절삭조건은 복합자동선반·오일 쿨런트 기준의 보수적 추천값입니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "가격과 구매 채널은 어떻게 되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "한국은 래피드 14,900원, 해외는 Gumroad $9.99(영어판)와 BOOTH ¥1,500(일본어판)에서 같은 v1.1.1을 판매합니다. 구성은 시리얼 잠금 APK + PC·아이폰용 잠금 HTML + 사용설명서 PDF + 정품인증 안내 TXT입니다."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="./assets/site.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+<div class="wrap header-in">
+<a class="brand" href="./"><img src="./assets/favicon.svg" alt="" width="38" height="38"><span>오일손 <small>SWISS-TYPE CNC TOOLKIT</small></span></a>
+<nav class="topnav" aria-label="주요 메뉴"><a href="#tools">계산기 10종</a><a href="#tables">기초홀 표</a><a href="#g76">G76 테이퍼 R</a><a href="#buy">구매</a><a href="#faq">FAQ</a></nav>
+<div class="header-tools">
+<nav class="langs" aria-label="Language"><a href="./" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="./en/" hreflang="en" lang="en">English</a><a href="./ja/" hreflang="ja" lang="ja">日本語</a></nav>
+<button class="icon-btn" id="themeBtn" type="button" data-to-light="라이트" data-to-dark="다크" aria-pressed="false">라이트</button>
+</div>
+</div>
+</header>
+
+<main id="main">
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<span class="hero-badge">v1.1.1 · 10종 계산기 · 오프라인 · Android APK + PC·아이폰 HTML</span>
+<h1>캐드(CAD) 앞에 앉지 않고, <span class="hl">기계 앞에서 바로바로 수정!</span></h1>
+<p class="lead">오일손(Oilson) <strong>자동복합선반 툴킷 10종</strong> — 육각 좌표부터 G76 나사, 탭, 들락날락 드릴, 터닝 칩브레이크, 소재 재료비까지. 값만 바꿔 넣으면 좌표표와 G코드가 곧바로 다시 나옵니다. 복합자동선반 11년 현장에서 쓰는 순서 그대로 만들었습니다.</p>
+<ul class="checks"><li>안드로이드 APK + PC·아이폰용 HTML, 같은 10종</li><li>시리얼 정품 인증 후 인터넷 없이 평생 사용</li><li>입력한 값은 기기 밖으로 나가지 않음 (APK는 인터넷 권한 없음)</li></ul>
+<div class="cta-row">
+<a class="btn btn-primary" href="https://www.latpeed.com/products/dvqFN" target="_blank" rel="noopener">래피드에서 구매 — 14,900원 →</a>
+<a class="btn btn-ghost" href="#tables">무료 기초홀 표 보기 ↓</a>
+</div>
+</div>
+<figure class="hero-fig">
+<img src="./assets/oilson-toolkit-v1.1.1.png" width="1000" height="750" alt="자동복합선반 툴킷 10종 v1.1.1 대표 이미지 — 복합자동선반 현장용 계산기 10종" fetchpriority="high">
+<figcaption>자동복합선반 툴킷 10종 v1.1.1 (한국어 대표 이미지)</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="section alt" id="buy">
+<div class="wrap">
+<span class="eyebrow">공식 구매</span>
+<h2>3개국 공식 구매 — 어느 채널에서 사도 같은 v1.1.1·10종</h2>
+<p class="sub">가격은 채널의 현지 통화 기준입니다. 구매 후 받은 ZIP 하나에 시리얼 잠금 APK · PC·아이폰용 잠금 HTML · 사용설명서 PDF · 정품인증 안내 TXT가 들어 있습니다.</p>
+<div class="buy-grid">
+<a class="buy-card featured" href="https://www.latpeed.com/products/dvqFN" target="_blank" rel="noopener">
+<span class="pick">추천</span>
+<span class="flag" aria-hidden="true">🇰🇷</span>
+<span class="region">한국 · 한국어</span>
+<span class="platform">래피드 Latpeed</span>
+<span class="what">오일손 자동복합선반 툴킷 10종 v1.1.1</span>
+<span class="price">14,900원</span>
+<span class="go">래피드에서 구매 →</span>
+</a>
+<a class="buy-card" href="https://oilsoncnc.gumroad.com/l/swiss-cnc-toolkit" target="_blank" rel="noopener">
+
+<span class="flag" aria-hidden="true">🇺🇸</span>
+<span class="region">해외 · English</span>
+<span class="platform">Gumroad</span>
+<span class="what">Oilson Swiss-Type CNC Toolkit 10-in-1 v1.1.1 (영어판)</span>
+<span class="price">$9.99</span>
+<span class="go">Gumroad에서 구매 →</span>
+</a>
+<a class="buy-card" href="https://oilsoncnc.booth.pm/items/9518212" target="_blank" rel="noopener">
+
+<span class="flag" aria-hidden="true">🇯🇵</span>
+<span class="region">해외 · 日本語</span>
+<span class="platform">BOOTH</span>
+<span class="what">オイルソン 複合自動旋盤ツールキット10種 v1.1.1 (일본어판)</span>
+<span class="price">¥1,500</span>
+<span class="go">BOOTH에서 구매 →</span>
+</a>
+</div>
+<p class="buy-note">정품 인증: 첫 화면의 기기 코드(OS-XXXX-XXXX)를 구매처 메시지로 보내면 이 기기 전용 시리얼(ATK-XXXX-XXXX-XXXX)을 발급합니다. 1인 1기기이며, APK·HTML·브라우저마다 기기 코드가 따로 발급됩니다. 인증 후에는 인터넷 없이 평생 사용합니다.</p>
+</div>
+</section>
+
+<section class="section" id="tools">
+<div class="wrap">
+<span class="eyebrow">계산기 10종</span>
+<h2>10종 계산기 한눈에 보기</h2>
+<p class="sub">현장에서 자주 막히는 10곳을 하나의 오프라인 툴킷으로 모았습니다. 모든 계산기는 표준 추천과 보수적 추천을 함께 보여 줍니다.</p>
+<div class="tools-grid">
+<article class="tool">
+<div class="num">01</div>
+<h3>육각 좌표</h3>
+<p>외경/내경(렌치 홈) 육각 좌표표와 G12.1 극좌표·C축 6면 분할 G코드. 모서리 귀(마우스 이어) 간섭 계산, 챔퍼, 1~3패스, 노무라 프리셋.</p>
+<div class="tags"><span class="tag">G12.1</span><span class="tag">C축 6면</span><span class="tag">1~3패스</span></div>
+</article>
+<article class="tool">
+<div class="num">02</div>
+<h3>D컷 · 이면 · 사각</h3>
+<p>D컷(1면)·이면(2면)·사각(4면) 외경/내경 좌표. G12.1 정면 / Y축 측면 밀링(C분할), 피삭재별 S·F 추천.</p>
+<div class="tags"><span class="tag">D컷</span><span class="tag">이면</span><span class="tag">사각</span></div>
+</article>
+<article class="tool">
+<div class="num">03</div>
+<h3>노즈 R · 테이퍼</h3>
+<p>인서트 노즈 R 보정(터닝·백터닝·보링), 테이퍼·모따기(C)·R 원호를 X/Z 절대치와 X/W 증분 G코드로.</p>
+<div class="tags"><span class="tag">G40</span><span class="tag">노즈 R</span><span class="tag">테이퍼</span></div>
+</article>
+<article class="tool">
+<div class="num">04</div>
+<h3>나사 (G76)</h3>
+<p>M·PT·NPT·PF·UN 외경/내경 나사 2행 G76 코드. 첫 절입 Q·최소 절입·정삭 여유, 시아게 Q=P 옵션, PT·NPT 테이퍼 R=ΔZ/32 자동 계산.</p>
+<div class="tags"><span class="tag">G76</span><span class="tag">PT·NPT 테이퍼</span><span class="tag">시아게 Q=P</span></div>
+</article>
+<article class="tool">
+<div class="num">05</div>
+<h3>엔드밀 절삭조건</h3>
+<p>피삭재 12종, 직경·날수·풀 슬롯, 표준/보수적 추천(Vc·fz·RPM·이송), 최대 회전수 상한, G코드 한 줄.</p>
+<div class="tags"><span class="tag">Vc</span><span class="tag">fz</span><span class="tag">RPM 상한</span></div>
+</article>
+<article class="tool">
+<div class="num">06</div>
+<h3>탭 계산기</h3>
+<p>M·넘버(#)·UN·PT·NPT·PF·직접 입력, 전조탭/스파이럴탭, 피삭재 11종, 기초홀·회전수·이송(G99/G98), M29·G84·G80·노무라 G88/G88.1·한화 G184.</p>
+<div class="tags"><span class="tag">전조탭</span><span class="tag">스파이럴탭</span><span class="tag">기초홀</span></div>
+</article>
+<article class="tool">
+<div class="num">07</div>
+<h3>절단 · 홈 조건</h3>
+<p>컷오프/외경 홈 Vc·이송 추천, G50 회전수 상한, G75 칩브레이크(들락날락) 절단 + 중심부 2단 감속. 인서트 폭 1.5~4.0.</p>
+<div class="tags"><span class="tag">G75</span><span class="tag">컷오프</span><span class="tag">2단 감속</span></div>
+</article>
+<article class="tool">
+<div class="num">08</div>
+<h3>들락날락 드릴</h3>
+<p>소구경 크로스 X / 정면 Z 드릴용 G1 매크로. #100~#104 다섯 값, G98/G99, 예상 가공 시간·단계 미리보기.</p>
+<div class="tags"><span class="tag">G1 매크로</span><span class="tag">크로스 X</span><span class="tag">정면 Z</span></div>
+</article>
+<article class="tool">
+<div class="num">09</div>
+<h3>터닝 칩브레이크</h3>
+<p>Z+ 절입, 목표 도달→후퇴→목표 대기 매크로. 재질 10종·외경·편측 절입량으로 표준/보수적 S·F 추천.</p>
+<div class="tags"><span class="tag">Z+ 절입</span><span class="tag">칩브레이크</span><span class="tag">IF 목표 초과 방지</span></div>
+</article>
+<article class="tool">
+<div class="num">10</div>
+<h3>소재 · 재료비</h3>
+<p>환봉·육각봉·사각봉, 재질 11종 비중·단가. 바 1본당 수량, 1개당 실재료비, 필요 바 수, 총 재료비.</p>
+<div class="tags"><span class="tag">환봉</span><span class="tag">육각봉</span><span class="tag">견적 재료비</span></div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="section alt" id="tables">
+<div class="wrap">
+<span class="eyebrow">무료 레퍼런스</span>
+<h2>무료 탭 기초홀 표 — 넘버탭 · PT(Rc) · NPT · PF(G)</h2>
+<p class="sub">현장에서 가장 자주 찾는 기초홀 표를 무료로 공개합니다. 검색칸에 &#x27;1/4&#x27;, &#x27;#6&#x27;, &#x27;NPT&#x27;처럼 입력하면 세 표에서 바로 찾아 줍니다.</p>
+<div class="filter-bar">
+<label for="tapFilter">규격 검색</label>
+<input type="search" id="tapFilter" name="tapFilter" autocomplete="off" spellcheck="false" placeholder="예) 1/4, #6-32, NPT 1/2, PF 3/8" aria-label="규격 검색">
+<span class="filter-count" id="filterCount" data-msg="표시 {n} / 전체 {total}개 규격"></span>
+</div>
+<p class="filter-empty" id="filterEmpty" hidden>검색 결과가 없습니다. 다른 규격명(예: 1/4, #8, PT 1/8)으로 검색해 보세요.</p>
+<div class="table-card ">
+<h3>1. 넘버탭 기초홀 표 (#0-80 ~ #12-28 · UNC/UNF)</h3>
+<p class="cap">인치 넘버탭(기계 나사) — 절삭탭은 65~75% 나사산 기준 표준 드릴, 전조탭은 참고값</p>
+<div class="table-wrap">
+<table class="tap-table">
+<thead><tr><th>호칭</th><th>외경 d (mm)</th><th>산수 (TPI)</th><th>피치 P (mm)</th><th>절삭탭 기초홀 Ø (표준 드릴)</th><th>전조탭 기초홀 참고 (mm)</th></tr></thead>
+<tbody>
+<tr data-key="#0-80 UNF #0-80 1.524 80 0.318 1.19 3/64″ 1.38"><td class="size">#0-80 UNF</td><td class="n">1.524</td><td class="n">80</td><td class="n">0.318</td><td class="hole">1.19 <span class="drill">(3/64″)</span></td><td class="n">1.38</td></tr>
+<tr data-key="#1-64 UNC #1-64 1.854 64 0.397 1.51 #53 1.68"><td class="size">#1-64 UNC</td><td class="n">1.854</td><td class="n">64</td><td class="n">0.397</td><td class="hole">1.51 <span class="drill">(#53)</span></td><td class="n">1.68</td></tr>
+<tr data-key="#1-72 UNF #1-72 1.854 72 0.353 1.51 #53 1.70"><td class="size">#1-72 UNF</td><td class="n">1.854</td><td class="n">72</td><td class="n">0.353</td><td class="hole">1.51 <span class="drill">(#53)</span></td><td class="n">1.70</td></tr>
+<tr data-key="#2-56 UNC #2-56 2.184 56 0.454 1.78 #50 1.98"><td class="size">#2-56 UNC</td><td class="n">2.184</td><td class="n">56</td><td class="n">0.454</td><td class="hole">1.78 <span class="drill">(#50)</span></td><td class="n">1.98</td></tr>
+<tr data-key="#2-64 UNF #2-64 2.184 64 0.397 1.78 #50 2.01"><td class="size">#2-64 UNF</td><td class="n">2.184</td><td class="n">64</td><td class="n">0.397</td><td class="hole">1.78 <span class="drill">(#50)</span></td><td class="n">2.01</td></tr>
+<tr data-key="#3-48 UNC #3-48 2.515 48 0.529 1.99 #47 2.28"><td class="size">#3-48 UNC</td><td class="n">2.515</td><td class="n">48</td><td class="n">0.529</td><td class="hole">1.99 <span class="drill">(#47)</span></td><td class="n">2.28</td></tr>
+<tr data-key="#3-56 UNF #3-56 2.515 56 0.454 2.08 #45 2.31"><td class="size">#3-56 UNF</td><td class="n">2.515</td><td class="n">56</td><td class="n">0.454</td><td class="hole">2.08 <span class="drill">(#45)</span></td><td class="n">2.31</td></tr>
+<tr data-key="#4-40 UNC #4-40 2.845 40 0.635 2.26 #43 2.56"><td class="size">#4-40 UNC</td><td class="n">2.845</td><td class="n">40</td><td class="n">0.635</td><td class="hole">2.26 <span class="drill">(#43)</span></td><td class="n">2.56</td></tr>
+<tr data-key="#4-48 UNF #4-48 2.845 48 0.529 2.37 #42 2.61"><td class="size">#4-48 UNF</td><td class="n">2.845</td><td class="n">48</td><td class="n">0.529</td><td class="hole">2.37 <span class="drill">(#42)</span></td><td class="n">2.61</td></tr>
+<tr data-key="#5-40 UNC #5-40 3.175 40 0.635 2.58 #38 2.89"><td class="size">#5-40 UNC</td><td class="n">3.175</td><td class="n">40</td><td class="n">0.635</td><td class="hole">2.58 <span class="drill">(#38)</span></td><td class="n">2.89</td></tr>
+<tr data-key="#5-44 UNF #5-44 3.175 44 0.577 2.64 #37 2.92"><td class="size">#5-44 UNF</td><td class="n">3.175</td><td class="n">44</td><td class="n">0.577</td><td class="hole">2.64 <span class="drill">(#37)</span></td><td class="n">2.92</td></tr>
+<tr data-key="#6-32 UNC #6-32 3.505 32 0.794 2.71 #36 3.15"><td class="size">#6-32 UNC</td><td class="n">3.505</td><td class="n">32</td><td class="n">0.794</td><td class="hole">2.71 <span class="drill">(#36)</span></td><td class="n">3.15</td></tr>
+<tr data-key="#6-40 UNF #6-40 3.505 40 0.635 2.87 #33 3.22"><td class="size">#6-40 UNF</td><td class="n">3.505</td><td class="n">40</td><td class="n">0.635</td><td class="hole">2.87 <span class="drill">(#33)</span></td><td class="n">3.22</td></tr>
+<tr data-key="#8-32 UNC #8-32 4.166 32 0.794 3.45 #29 3.81"><td class="size">#8-32 UNC</td><td class="n">4.166</td><td class="n">32</td><td class="n">0.794</td><td class="hole">3.45 <span class="drill">(#29)</span></td><td class="n">3.81</td></tr>
+<tr data-key="#8-36 UNF #8-36 4.166 36 0.706 3.45 #29 3.85"><td class="size">#8-36 UNF</td><td class="n">4.166</td><td class="n">36</td><td class="n">0.706</td><td class="hole">3.45 <span class="drill">(#29)</span></td><td class="n">3.85</td></tr>
+<tr data-key="#10-24 UNC #10-24 4.826 24 1.058 3.80 #25 4.35"><td class="size">#10-24 UNC</td><td class="n">4.826</td><td class="n">24</td><td class="n">1.058</td><td class="hole">3.80 <span class="drill">(#25)</span></td><td class="n">4.35</td></tr>
+<tr data-key="#10-32 UNF #10-32 4.826 32 0.794 4.04 #21 4.47"><td class="size">#10-32 UNF</td><td class="n">4.826</td><td class="n">32</td><td class="n">0.794</td><td class="hole">4.04 <span class="drill">(#21)</span></td><td class="n">4.47</td></tr>
+<tr data-key="#12-24 UNC #12-24 5.486 24 1.058 4.50 #16 5.01"><td class="size">#12-24 UNC</td><td class="n">5.486</td><td class="n">24</td><td class="n">1.058</td><td class="hole">4.50 <span class="drill">(#16)</span></td><td class="n">5.01</td></tr>
+<tr data-key="#12-28 UNF #12-28 5.486 28 0.907 4.62 #14 5.08"><td class="size">#12-28 UNF</td><td class="n">5.486</td><td class="n">28</td><td class="n">0.907</td><td class="hole">4.62 <span class="drill">(#14)</span></td><td class="n">5.08</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">절삭탭 기초홀은 표준 드릴을 mm로 환산한 값입니다(예: #6-32 → #36 = 2.71 mm). 전조탭은 D − 0.45P 근사값이며 소재·경도에 따라 성형 높이가 달라지므로 초도품은 나사 게이지로 확인하세요. 툴킷 탭 계산기는 같은 값을 소수 둘째 자리에서 반올림해 표시합니다(예: #5-40 → 2.60, #10-32 → 4.05).</p>
+</div>
+<h3>2. PT(Rc) · NPT · PF(G) 기초홀 표 (1/16″ ~ 1″)</h3>
+<div class="table-card ">
+<h3>PT (Rc)</h3>
+<p class="cap">PT(Rc) — JIS B 0203 · ISO 7-1, 55°, 테이퍼 1:16 · 스트레이트 기초홀(리머 없이)</p>
+<div class="table-wrap">
+<table class="tap-table">
+<thead><tr><th>호칭</th><th>산수</th><th>피치 P (mm)</th><th>외경 d (mm)</th><th>기초홀 Ø (mm)</th><th>메이커 권장 범위 (mm)</th></tr></thead>
+<tbody>
+<tr data-key="PT 1/16-28 Rc 1/16-28 R 1/16-28 28 0.907 7.723 6.2 6.1–6.2"><td class="size">PT 1/16-28</td><td class="n">28</td><td class="n">0.907</td><td class="n">7.723</td><td class="hole">6.2</td><td class="n">6.1–6.2</td></tr>
+<tr data-key="PT 1/8-28 Rc 1/8-28 R 1/8-28 28 0.907 9.728 8.4 8.1–8.2"><td class="size">PT 1/8-28</td><td class="n">28</td><td class="n">0.907</td><td class="n">9.728</td><td class="hole">8.4</td><td class="n">8.1–8.2</td></tr>
+<tr data-key="PT 1/4-19 Rc 1/4-19 R 1/4-19 19 1.337 13.157 11.2 10.7–10.9"><td class="size">PT 1/4-19</td><td class="n">19</td><td class="n">1.337</td><td class="n">13.157</td><td class="hole">11.2</td><td class="n">10.7–10.9</td></tr>
+<tr data-key="PT 3/8-19 Rc 3/8-19 R 3/8-19 19 1.337 16.662 14.7 14.2–14.4"><td class="size">PT 3/8-19</td><td class="n">19</td><td class="n">1.337</td><td class="n">16.662</td><td class="hole">14.7</td><td class="n">14.2–14.4</td></tr>
+<tr data-key="PT 1/2-14 Rc 1/2-14 R 1/2-14 14 1.814 20.955 18.2 17.6–17.9"><td class="size">PT 1/2-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">20.955</td><td class="hole">18.2</td><td class="n">17.6–17.9</td></tr>
+<tr data-key="PT 3/4-14 Rc 3/4-14 R 3/4-14 14 1.814 26.441 23.6 23.0–23.3"><td class="size">PT 3/4-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">26.441</td><td class="hole">23.6</td><td class="n">23.0–23.3</td></tr>
+<tr data-key="PT 1-11 Rc 1-11 R 1-11 11 2.309 33.249 29.7 29.0–29.3"><td class="size">PT 1-11</td><td class="n">11</td><td class="n">2.309</td><td class="n">33.249</td><td class="hole">29.7</td><td class="n">29.0–29.3</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">&#x27;기초홀&#x27;은 툴킷 탭 계산기 v1.1.1의 기본값(스트레이트 홀, 리머 없이)이고, &#x27;메이커 권장 범위&#x27;는 YAMAWA 카탈로그의 리머 유/무 값입니다. 자료에 따라 0.1~0.4 mm 차이가 있으니 어느 쪽을 써도 무방하며, 초도품은 나사 게이지로 확인하세요.</p>
+</div>
+<div class="table-card ">
+<h3>NPT</h3>
+<p class="cap">NPT — ASME B1.20.1, 60°, 테이퍼 1:16 · 스트레이트 기초홀(리머 없이)</p>
+<div class="table-wrap">
+<table class="tap-table">
+<thead><tr><th>호칭</th><th>산수</th><th>피치 P (mm)</th><th>외경 d (mm)</th><th>기초홀 Ø (mm)</th><th>미국 차트 참고 (리머 없이)</th></tr></thead>
+<tbody>
+<tr data-key="NPT 1/16-27  27 0.941 7.938 6.2 C 6.15 / D 6.25"><td class="size">NPT 1/16-27</td><td class="n">27</td><td class="n">0.941</td><td class="n">7.938</td><td class="hole">6.2</td><td class="n">C 6.15 / D 6.25</td></tr>
+<tr data-key="NPT 1/8-27  27 0.941 10.287 8.5 Q 8.43"><td class="size">NPT 1/8-27</td><td class="n">27</td><td class="n">0.941</td><td class="n">10.287</td><td class="hole">8.5</td><td class="n">Q 8.43</td></tr>
+<tr data-key="NPT 1/4-18  18 1.411 13.716 11.1 7/16″ 11.11"><td class="size">NPT 1/4-18</td><td class="n">18</td><td class="n">1.411</td><td class="n">13.716</td><td class="hole">11.1</td><td class="n">7/16″ 11.11</td></tr>
+<tr data-key="NPT 3/8-18  18 1.411 17.145 14.5 9/16″ 14.29"><td class="size">NPT 3/8-18</td><td class="n">18</td><td class="n">1.411</td><td class="n">17.145</td><td class="hole">14.5</td><td class="n">9/16″ 14.29</td></tr>
+<tr data-key="NPT 1/2-14  14 1.814 21.336 17.9 45/64″ 17.86"><td class="size">NPT 1/2-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">21.336</td><td class="hole">17.9</td><td class="n">45/64″ 17.86</td></tr>
+<tr data-key="NPT 3/4-14  14 1.814 26.670 23.4 29/32″ 23.02"><td class="size">NPT 3/4-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">26.670</td><td class="hole">23.4</td><td class="n">29/32″ 23.02</td></tr>
+<tr data-key="NPT 1-11.5  11.5 2.209 33.401 29.4 1-9/64″ 28.97"><td class="size">NPT 1-11.5</td><td class="n">11.5</td><td class="n">2.209</td><td class="n">33.401</td><td class="hole">29.4</td><td class="n">1-9/64″ 28.97</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">1/16 NPT는 Letter C(6.15 mm) 또는 D(6.25 mm) 드릴, 1/8 NPT는 Q(8.43 mm) 드릴이 미국 차트의 표준입니다. 테이퍼 리머를 먼저 쓰면 더 작은 드릴(A 5.94, 21/64″ 8.33 등)로 뚫습니다. NPT와 PT(Rc)는 산 각도(60°/55°)가 달라 서로 호환되지 않습니다.</p>
+</div>
+<div class="table-card ">
+<h3>PF (G)</h3>
+<p class="cap">PF(G) — JIS B 0202 · ISO 228-1, 55°, 평행 나사 · 스트레이트 기초홀</p>
+<div class="table-wrap">
+<table class="tap-table">
+<thead><tr><th>호칭</th><th>산수</th><th>피치 P (mm)</th><th>외경 d (mm)</th><th>기초홀 Ø (mm)</th><th>내경 D1 범위 (mm)</th></tr></thead>
+<tbody>
+<tr data-key="PF 1/16-28 G 1/16-28 28 0.907 7.723 6.8 6.561–6.843"><td class="size">PF 1/16-28</td><td class="n">28</td><td class="n">0.907</td><td class="n">7.723</td><td class="hole">6.8</td><td class="n">6.561–6.843</td></tr>
+<tr data-key="PF 1/8-28 G 1/8-28 28 0.907 9.728 8.8 8.566–8.848"><td class="size">PF 1/8-28</td><td class="n">28</td><td class="n">0.907</td><td class="n">9.728</td><td class="hole">8.8</td><td class="n">8.566–8.848</td></tr>
+<tr data-key="PF 1/4-19 G 1/4-19 19 1.337 13.157 11.8 11.445–11.890"><td class="size">PF 1/4-19</td><td class="n">19</td><td class="n">1.337</td><td class="n">13.157</td><td class="hole">11.8</td><td class="n">11.445–11.890</td></tr>
+<tr data-key="PF 3/8-19 G 3/8-19 19 1.337 16.662 15.2 14.950–15.395"><td class="size">PF 3/8-19</td><td class="n">19</td><td class="n">1.337</td><td class="n">16.662</td><td class="hole">15.2</td><td class="n">14.950–15.395</td></tr>
+<tr data-key="PF 1/2-14 G 1/2-14 14 1.814 20.955 19.0 18.631–19.172"><td class="size">PF 1/2-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">20.955</td><td class="hole">19.0</td><td class="n">18.631–19.172</td></tr>
+<tr data-key="PF 3/4-14 G 3/4-14 14 1.814 26.441 24.5 24.117–24.658"><td class="size">PF 3/4-14</td><td class="n">14</td><td class="n">1.814</td><td class="n">26.441</td><td class="hole">24.5</td><td class="n">24.117–24.658</td></tr>
+<tr data-key="PF 1-11 G 1-11 11 2.309 33.249 30.8 30.291–30.931"><td class="size">PF 1-11</td><td class="n">11</td><td class="n">2.309</td><td class="n">33.249</td><td class="hole">30.8</td><td class="n">30.291–30.931</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">PF(G)는 평행 나사로 ISO 228-1 내경(D1) 범위 안의 드릴을 씁니다. 표의 기초홀은 그 범위에서 고른 표준 드릴입니다(예: G1/4 → 11.8 mm).</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="g76">
+<div class="wrap">
+<span class="eyebrow">G76 테이퍼</span>
+<h2>PT · NPT G76 테이퍼 — R = ΔZ ÷ 32 자동 계산 원리</h2>
+<p>PT(Rc)·NPT의 테이퍼는 <strong>지름 기준 1:16</strong>입니다. 반지름 변화는 그 절반이므로, 축 방향 이동거리 ΔZ에 대한 반지름 변화는 ΔZ ÷ 32가 됩니다. Fanuc 2행 G76의 <code>R</code>은 시작점과 끝점의 <strong>반지름 차이</strong>를 지령하는 값이라, 이동거리만 알면 R이 자동으로 나옵니다.</p>
+<div class="formula">R = ΔZ ÷ 32 <span class="small-note">(ΔZ = |끝 Z − 시작 Z|)</span></div>
+<ol class="steps">
+<li><strong>시작 Z</strong>(리드인 포함)와 <strong>끝 Z</strong>를 정합니다 → <code>ΔZ = |끝 Z − 시작 Z|</code></li><li><code>R = ΔZ ÷ 32</code> — 소수 셋째 자리에서 반올림</li><li>R의 부호 — 내경 X+ · Z+ 가공 기준 <code>+R</code>, 외경 나사는 <code>−R</code>. 진입 방향과 Z축 좌표계에 따라 반대가 될 수 있으니 드라이런으로 확인하세요.</li><li>산높이 <code>P = 0.64 × 피치</code>(55°: PT·PF) 또는 <code>0.65 × 피치</code>(60°: NPT·M) — μm 단위로 G76 둘째 줄 <code>P</code>에 적습니다.</li>
+</ol>
+<div class="example">
+<h3>예시 — PT 1/2-14 내경 나사, Z+ 가공</h3>
+<div class="given"><div><b>호칭 외경 D</b> 20.955 mm</div><div><b>피치 P</b> 1.814 mm (14산)</div><div><b>내경 목표 X</b> 18.631 mm (파이프 끝단 내경 D1, JIS B 0203)</div><div><b>기초홀</b> Ø18.2 mm</div><div><b>시작 Z → 끝 Z</b> −2.0 → 12.0 (리드인 2 mm 포함)</div><div><b>ΔZ (가공거리)</b> 14.0 mm</div><div><b>R = ΔZ ÷ 32</b> 14.0 ÷ 32 = 0.438 mm</div><div><b>산높이 P</b> 0.64 × 1.814 = 1.161 → P1161</div></div>
+<pre class="code">G76 P020055 Q50 R0.020 ;
+G76 X18.631 Z12.000 R0.438 P1161 Q150 F1.814 ;</pre>
+<p class="small-note">P020055 = 정삭 반복 02회 · 모따기(시작) 00 · 나사각 55°. Q50은 최소 절입, 둘째 줄 Q150은 첫 절입(μm)입니다. 같은 조건을 툴킷의 G76 계산기에 넣으면 이 두 줄이 그대로 나옵니다. 위 예시는 내경 X+ 기준이므로 R이 +0.438입니다.</p>
+</div>
+<h3>ΔZ 이동거리별 R 빠른 표 (1:16 테이퍼)</h3>
+<div class="table-wrap" style="max-width:520px">
+<table class="tap-table" style="min-width:320px">
+<thead><tr><th>가공거리 ΔZ (mm)</th><th>R (mm)</th></tr></thead>
+<tbody>
+<tr><td class="n">5</td><td class="hole">0.156</td></tr>
+<tr><td class="n">8</td><td class="hole">0.250</td></tr>
+<tr><td class="n">10</td><td class="hole">0.313</td></tr>
+<tr><td class="n">12</td><td class="hole">0.375</td></tr>
+<tr><td class="n">12.7</td><td class="hole">0.397</td></tr>
+<tr><td class="n">14</td><td class="hole">0.438</td></tr>
+<tr><td class="n">15</td><td class="hole">0.469</td></tr>
+<tr><td class="n">16</td><td class="hole">0.500</td></tr>
+<tr><td class="n">20</td><td class="hole">0.625</td></tr>
+<tr><td class="n">25</td><td class="hole">0.781</td></tr>
+<tr><td class="n">30</td><td class="hole">0.938</td></tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">표의 R은 ΔZ ÷ 32를 소수 셋째 자리에서 반올림한 값입니다. 예: NPT 1/4-18을 12 mm 가공하면 R = 0.375 mm.</p>
+<div class="caution"><p style="margin:0">⚠ 예시는 Fanuc 복합자동선반 기준의 참고용입니다. 실가공 전 반드시 드라이런(싱글블록 · 급이송 오버라이드 · Z/공구 간섭 확인)으로 R 부호와 좌표를 검증하세요.</p></div>
+</div>
+</section>
+
+<section class="section alt" id="why">
+<div class="wrap">
+<span class="eyebrow">Why Oilson</span>
+<h2>이 툴킷의 차이점</h2>
+<div class="why-grid">
+<div class="why"><b>복합자동선반 기준</b><span>밀링 최고 회전수 상한, 오일 쿨런트 기준 보수적 Vc, 라이브툴 T4600~T4800, MAIN/SUB Z 방향, 노무라 M코드(M24/M83 등)까지 반영.</span></div>
+<div class="why"><b>표준 · 보수적 두 값을 나란히</b><span>표준 추천과 보수적 추천을 함께 보여 주고, 버튼 한 번으로 매크로·코드에 적용합니다.</span></div>
+<div class="why"><b>실수 방지 경고</b><span>공구가 이면폭보다 크면 경고, 후퇴거리 ≥ 절입량 경고, G99/G98 단위 불일치 경고, 목표 초과 방지(IF [ #104 GT #101 ] THEN #104 = #101).</span></div>
+<div class="why"><b>입력값 자동 저장 · 완전 오프라인</b><span>계산기를 껐다 켜도 마지막 입력값이 남습니다. 인증 후 계정·로그인·구독 없이 기기 안에서만 동작하고, APK는 인터넷 권한 자체가 없습니다.</span></div>
+</div>
+<div class="caution">
+<h3>⚠ 꼭 읽어주세요 (현장 주의사항)</h3>
+<p>모든 G코드·좌표·절삭조건은 Fanuc 복합자동선반 기준의 참고용입니다. 실가공 전 반드시 드라이런(싱글블록 · 급이송 오버라이드 · Z/공구 간섭 확인)으로 검증하세요.</p><p>노무라 크로스 탭은 기종에 따라 G88 또는 G88.1일 수 있고, 한화 크로스 탭 G184의 D값은 바닥 드웰 시간(초)입니다. 탭 사이클의 R(절대/증분), M29·G84, C축 클램프·회전공구 M코드는 기종별로 다르므로 장비 매뉴얼을 따르세요.</p><p>절삭조건은 복합자동선반·오일 쿨런트 기준의 보수적 추천값이며, 소재·공구·강성에 따라 달라집니다. 재료 단가·비중은 참고값이니 견적 전 실제 매입 단가로 바꿔 입력하세요.</p><p>이 페이지의 무료 기초홀 표는 JIS·ISO·ASME 규격과 탭 메이커 카탈로그를 대조한 참고값입니다. 초도품은 반드시 나사 게이지로 확인하세요.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="faq">
+<div class="wrap">
+<span class="eyebrow">FAQ</span>
+<h2>자주 묻는 질문</h2>
+<div class="faq">
+<details open>
+<summary>인터넷이 없는 현장에서도 쓸 수 있나요?</summary>
+<p class="a">네. 10종 계산기가 모두 파일 안에 들어 있어 인터넷 연결 없이 동작합니다. 안드로이드 APK는 인터넷 권한 자체가 없고, 시리얼 정품 인증도 기기 안에서 오프라인으로 확인됩니다.</p>
+</details>
+<details>
+<summary>안드로이드 폰이 없어도 쓸 수 있나요?</summary>
+<p class="a">네. PC(Windows·Mac, Chrome/Edge)와 아이폰·아이패드(Safari)에서는 PC·아이폰용 잠금 HTML로 같은 10종을 씁니다. 안드로이드 폰에서는 APK로 앱처럼 쓰는 것이 가장 편합니다.</p>
+</details>
+<details>
+<summary>정품 인증은 어떻게 하나요?</summary>
+<p class="a">첫 화면에서 [기기 코드 복사] → 구매한 채널 메시지로 기기 코드(OS-XXXX-XXXX) 전송 → 판매자가 발급한 시리얼(ATK-XXXX-XXXX-XXXX) 입력 → [정품 인증하기] 순서입니다. 1인 1기기 기준이며, APK와 HTML, 브라우저마다 기기 코드가 따로 발급됩니다.</p>
+</details>
+<details>
+<summary>어떤 장비에서 쓰나요?</summary>
+<p class="a">Fanuc 제어 복합자동선반 기준입니다. 육각 계산기에는 일반(한화·넥스턴)과 노무라 프리셋이 있고, 탭 계산기는 미쓰비시·노무라 정면(G84), 노무라 크로스(G88·기종별 G88.1), 한화 크로스(G184) 예시 코드를 보여 줍니다. M코드와 사이클 사양은 기종마다 다르므로 장비 매뉴얼과 드라이런으로 확인하세요.</p>
+</details>
+<details>
+<summary>계산 결과를 그대로 가공에 써도 되나요?</summary>
+<p class="a">모든 G코드·좌표·절삭조건은 참고용입니다. 실가공 전 반드시 드라이런(싱글블록·급이송 오버라이드·Z/공구 간섭 확인)을 하세요. 절삭조건은 복합자동선반·오일 쿨런트 기준의 보수적 추천값입니다.</p>
+</details>
+<details>
+<summary>가격과 구매 채널은 어떻게 되나요?</summary>
+<p class="a">한국은 래피드 14,900원, 해외는 Gumroad $9.99(영어판)와 BOOTH ¥1,500(일본어판)에서 같은 v1.1.1을 판매합니다. 구성은 시리얼 잠금 APK + PC·아이폰용 잠금 HTML + 사용설명서 PDF + 정품인증 안내 TXT입니다.</p>
+</details>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-links">
+<a href="./" hreflang="ko" lang="ko">한국어</a>
+<a href="./en/" hreflang="en" lang="en">English</a>
+<a href="./ja/" hreflang="ja" lang="ja">日本語</a>
+<a href="./sitemap.xml">sitemap.xml</a>
+<a href="https://www.latpeed.com/products/dvqFN" target="_blank" rel="noopener">Latpeed</a>
+<a href="https://oilsoncnc.gumroad.com/l/swiss-cnc-toolkit" target="_blank" rel="noopener">Gumroad</a>
+<a href="https://oilsoncnc.booth.pm/items/9518212" target="_blank" rel="noopener">BOOTH</a>
+</div>
+<p>© 2026 오일손 (Oilson) · 자동복합선반 툴킷 10종 v1.1.1. 이 페이지의 무료 기초홀 표는 JIS·ISO·ASME 규격과 탭 메이커(YAMAWA·OSG) 카탈로그를 대조해 정리한 참고값입니다.</p>
+<p>모든 G코드·좌표·절삭조건은 Fanuc 복합자동선반 기준의 참고용이며, 실가공 전 드라이런과 장비 매뉴얼 확인이 필요합니다. 가공 결과에 대한 책임은 가공자 본인에게 있습니다.</p>
+<a class="to-top" href="#top">↑ 맨 위로</a>
+</div>
+</footer>
+</body>
+</html>
