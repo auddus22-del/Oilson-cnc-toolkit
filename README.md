@@ -2,11 +2,11 @@
 
 Oilson Swiss-Type CNC Toolkit 10-in-1 — official info page + free tap drill charts.
 
-- 공개 페이지: https://auddus22-del.github.io/oilson-cnc-toolkit/
-- 한국어: `index.html` → https://auddus22-del.github.io/oilson-cnc-toolkit/
-- English: `en/index.html` → https://auddus22-del.github.io/oilson-cnc-toolkit/en/
-- 日本語: `ja/index.html` → https://auddus22-del.github.io/oilson-cnc-toolkit/ja/
-- sitemap: https://auddus22-del.github.io/oilson-cnc-toolkit/sitemap.xml
+- 공개 페이지: https://auddus22-del.github.io/Oilson-cnc-toolkit/
+- 한국어: `index.html` → https://auddus22-del.github.io/Oilson-cnc-toolkit/
+- English: `en/index.html` → https://auddus22-del.github.io/Oilson-cnc-toolkit/en/
+- 日本語: `ja/index.html` → https://auddus22-del.github.io/Oilson-cnc-toolkit/ja/
+- sitemap: https://auddus22-del.github.io/Oilson-cnc-toolkit/sitemap.xml
 
 ## 구성
 

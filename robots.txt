@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://auddus22-del.github.io/oilson-cnc-toolkit/sitemap.xml
+Sitemap: https://auddus22-del.github.io/Oilson-cnc-toolkit/sitemap.xml
